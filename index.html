@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nutrimundi — Tu atlas práctico de nutrición en Perú | LuisEntrenaPE</title>
+  <meta name="description" content="Calculadora científica de macros (Mifflin-St Jeor / Cunningham), catálogo de 108 comidas reales de Perú, lista de compras consolidada, equivalencias rápidas y foro educativo." />
+  <meta name="theme-color" content="#0F766E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <button type="button" class="brand" id="brand-home-btn" aria-label="Ir al inicio de Nutrimundi">
+          <div class="brand-mark" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M3.6 9h16.8"></path>
+              <path d="M12 3a14 14 0 0 1 0 18"></path>
+              <path d="M12 3a14 14 0 0 0 0 18"></path>
+            </svg>
+          </div>
+          <div>
+            <div class="brand-title">Nutrimundi <span class="version-pill">v2026</span></div>
+            <div class="brand-sub">por LuisEntrenaPE · Perú</div>
+          </div>
+        </button>
+
+        <div class="header-actions">
+          <button type="button" class="btn btn-soft btn-sm" data-open-alianzas>Alianzas</button>
+          <a class="btn btn-wa btn-sm" data-wa-plan href="https://wa.me/51922370682" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+
+        <nav class="nav-tabs" aria-label="Secciones de Nutrimundi">
+          <button type="button" class="nav-tab active" data-tab="tab-calc">Calculadora</button>
+          <button type="button" class="nav-tab" data-tab="tab-comidas"><span data-total-meals>108</span> Comidas</button>
+          <button type="button" class="nav-tab" data-tab="tab-dia">Mi Día <span class="nav-badge muted" id="nav-dia-badge">0</span></button>
+          <button type="button" class="nav-tab" data-tab="tab-equiv">Equivalencias</button>
+          <button type="button" class="nav-tab" data-tab="tab-ciencia">Ciencia y Suplementos</button>
+          <button type="button" class="nav-tab" data-tab="tab-foro">Foro</button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ================= SECCIÓN 1: INICIO + CALCULADORA ================= -->
+    <section id="tab-calc" class="tab-panel active">
+      <div class="hero">
+        <div>
+          <span class="hero-eyebrow">Atlas práctico de nutrición · Perú</span>
+          <h1>Calcula tus macros y arma tu día con comida real.</h1>
+          <p>Fórmulas actualizadas con evidencia 2026, <strong data-total-meals>108</strong> platos adaptados al mercado peruano con pesos claros en <strong>crudo / cocido</strong>, lista de compras automática y foro educativo abierto.</p>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat"><strong data-total-meals>108</strong><span>comidas reales</span></div>
+          <div class="hero-stat"><strong>6 × 3</strong><span>categorías × metas</span></div>
+          <div class="hero-stat"><strong>v2026</strong><span>base científica</span></div>
+          <div class="hero-stat"><strong>S/ 0</strong><span>acceso gratis</span></div>
+        </div>
+      </div>
+
+      <div class="calc-grid">
+        <!-- Form Card -->
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+            <h2 style="margin:0;font-size:1.15rem;font-weight:800;">Tus datos</h2>
+            <span style="font-size:0.74rem;color:var(--muted);font-weight:600;">Se guarda solo en tu navegador</span>
+          </div>
+
+          <div class="form-grid">
+            <div class="field full">
+              <label>Sexo biológico (para la ecuación basal)</label>
+              <div class="segmented" role="group" aria-label="Sexo">
+                <button type="button" class="seg-btn active" data-sex="hombre">Hombre</button>
+                <button type="button" class="seg-btn" data-sex="mujer">Mujer</button>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="calc-edad">Edad (años)</label>
+              <input type="number" id="calc-edad" min="15" max="95" value="28" />
+            </div>
+            <div class="field">
+              <label for="calc-peso">Peso actual (kg)</label>
+              <input type="number" id="calc-peso" min="30" max="250" step="0.5" value="72" />
+            </div>
+            <div class="field">
+              <label for="calc-talla">Talla (cm)</label>
+              <input type="number" id="calc-talla" min="120" max="230" value="170" />
+            </div>
+            <div class="field">
+              <label for="calc-nivel">Nivel de entrenamiento</label>
+              <select id="calc-nivel">
+                <option value="Principiante">Principiante (&lt; 1 año)</option>
+                <option value="Intermedio" selected>Intermedio (1–3 años)</option>
+                <option value="Avanzado">Avanzado (&gt; 3 años)</option>
+              </select>
+              <span class="hint" id="wrap-nivel-hint">Principalmente relevante al pasar a volumen.</span>
+            </div>
+
+            <div class="field full">
+              <label for="calc-actividad">Nivel de actividad diaria</label>
+              <select id="calc-actividad"></select>
+            </div>
+
+            <div class="field full">
+              <label>Objetivo principal</label>
+              <div class="goal-cards">
+                <button type="button" class="goal-btn" data-goal="Definición">
+                  <strong>Definición</strong>
+                  <span>Déficit porcentual para perder grasa</span>
+                </button>
+                <button type="button" class="goal-btn active" data-goal="Mantenimiento">
+                  <strong>Mantenimiento</strong>
+                  <span>Recomposición y energía estable</span>
+                </button>
+                <button type="button" class="goal-btn" data-goal="Volumen">
+                  <strong>Volumen</strong>
+                  <span>Superávit limpio según tu nivel</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="field full hidden" id="wrap-deficit">
+              <label for="calc-deficit">Ritmo de déficit (Definición)</label>
+              <select id="calc-deficit">
+                <option value="suave">Suave (−15%) — ideal si ya tienes poca grasa o priorizas fuerza</option>
+                <option value="moderado" selected>Moderado (−20%) — punto equilibrado recomendado</option>
+                <option value="marcado">Marcado (−25%) — si tienes mayor reserva de grasa</option>
+              </select>
+            </div>
+
+            <div class="field full">
+              <div class="toggle-row">
+                <span>
+                  <strong>Conozco mi % de grasa corporal</strong>
+                  <small>Activa la ecuación de <strong>Cunningham</strong> (usa masa libre de grasa / FFM).</small>
+                </span>
+                <label class="switch" aria-label="Conozco mi porcentaje de grasa">
+                  <input type="checkbox" id="calc-usa-grasa" />
+                  <span class="slider"></span>
+                </label>
+              </div>
+            </div>
+
+            <div class="field full hidden" id="wrap-grasa">
+              <label for="calc-grasa-pct">% de grasa corporal estimado</label>
+              <input type="number" id="calc-grasa-pct" min="4" max="55" step="0.5" value="18" />
+              <span class="hint">No uses estimaciones al ojo extremas; si dudas, apaga la opción para usar Mifflin-St Jeor.</span>
+            </div>
+
+            <div class="field full" style="margin-top:4px;">
+              <button type="button" class="btn btn-primary btn-block" id="btn-calcular">Calcular mis macros</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Results Card -->
+        <div>
+          <div class="card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+              <span class="obj-badge Mantenimiento" id="res-obj-badge">Mantenimiento</span>
+              <span class="formula-pill" id="res-formula">Fórmula: Mifflin-St Jeor</span>
+            </div>
+
+            <div class="kcal-hero">
+              <div>
+                <div style="font-size:0.78rem;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:0.04em;">Meta diaria sugerida</div>
+                <div class="kcal-big" id="res-kcal">2,450 <small>kcal/día</small></div>
+              </div>
+              <span class="version-pill">Criterio v2026</span>
+            </div>
+
+            <div class="calc-meta-row">
+              <span>TMB (reposo): <strong id="res-bmr">—</strong></span>
+              <span>Mantenimiento (TDEE): <strong id="res-tdee">—</strong></span>
+              <span>Ajuste: <strong id="res-adj">—</strong></span>
+              <span>Agua ref.: <strong id="res-agua">—</strong></span>
+            </div>
+
+            <div class="macro-bar-stack" aria-label="Distribución de macronutrientes">
+              <div class="seg-p" id="bar-p" style="width:25%"></div>
+              <div class="seg-c" id="bar-c" style="width:50%"></div>
+              <div class="seg-f" id="bar-f" style="width:25%"></div>
+            </div>
+
+            <div class="macro-grid">
+              <div class="macro-box p">
+                <div class="m-label">Proteína</div>
+                <div class="m-val" id="res-p">— g</div>
+                <div class="m-sub" id="res-p-sub">—</div>
+              </div>
+              <div class="macro-box c">
+                <div class="m-label">Carbohidratos</div>
+                <div class="m-val" id="res-c">— g</div>
+                <div class="m-sub" id="res-c-sub">—</div>
+              </div>
+              <div class="macro-box f">
+                <div class="m-label">Grasas</div>
+                <div class="m-val" id="res-f">— g</div>
+                <div class="m-sub" id="res-f-sub">—</div>
+              </div>
+              <div class="macro-box fib">
+                <div class="m-label">Fibra sugerida</div>
+                <div class="m-val" id="res-fib">— g</div>
+                <div class="m-sub" id="res-fib-sub">14 g / 1,000 kcal</div>
+              </div>
+            </div>
+
+            <div class="note-box" id="res-notes"></div>
+
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              <button type="button" class="btn btn-primary btn-block" id="btn-ver-comidas-obj">Ver comidas de Mantenimiento →</button>
+              <button type="button" class="btn btn-secondary btn-block" id="btn-ir-dia-calc">Ir a Armador de Mi Día</button>
+            </div>
+          </div>
+
+          <!-- Aliado del mes (Monetización limpia desde día 1) -->
+          <div class="sponsor-card" id="aliado-mes-slot"></div>
+        </div>
+      </div>
+
+      <!-- Quick explore -->
+      <div style="margin-top:26px;">
+        <h3 style="margin:0 0 4px;font-size:1.1rem;font-weight:800;">Explorar por momento del día</h3>
+        <p style="margin:0;font-size:0.86rem;color:var(--muted);">Toca una categoría para filtrar directamente las recetas de Perú.</p>
+        <div class="explore-grid" id="explore-cat-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================= SECCIÓN 2: CATÁLOGO DE 108 COMIDAS ================= -->
+    <section id="tab-comidas" class="tab-panel">
+      <div class="section-head">
+        <div>
+          <h2>Catálogo de <span data-total-meals>108</span> Comidas Proteicas</h2>
+          <p>6 categorías × 3 objetivos × 6 platos reales adaptados a Perú. Toca cualquier plato para ver ingredientes en <strong>crudo / cocido</strong>, pasos, reemplazos y alérgenos.</p>
+        </div>
+      </div>
+
+      <div class="card card-tight filters-card">
+        <div class="filter-top">
+          <div class="search-wrap">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="search" id="catalog-search" placeholder="Buscar plato o ingrediente (ej. pollo, palta, quinua, atún, lúcuma...)" />
+          </div>
+          <select id="catalog-sort" aria-label="Ordenar comidas" style="padding:10px 12px;border:1px solid var(--line-strong);border-radius:10px;background:#fff;font-size:0.88rem;font-weight:600;">
+            <option value="relevancia">Orden: Catálogo</option>
+            <option value="proteina">Más proteína</option>
+            <option value="kcal_asc">Menos calorías</option>
+            <option value="kcal_desc">Más calorías</option>
+            <option value="rapido">Más rápido (min)</option>
+            <option value="fibra">Más fibra</option>
+          </select>
+        </div>
+
+        <div class="pill-row">
+          <span class="pill-row-label">Categoría:</span>
+          <div id="cat-pills" style="display:flex;flex-wrap:wrap;gap:6px;"></div>
+        </div>
+        <div class="pill-row">
+          <span class="pill-row-label">Objetivo:</span>
+          <div id="obj-pills" style="display:flex;flex-wrap:wrap;gap:6px;"></div>
+        </div>
+        <div class="pill-row">
+          <span class="pill-row-label">Etiquetas:</span>
+          <div id="tag-pills" style="display:flex;flex-wrap:wrap;gap:6px;"></div>
+        </div>
+
+        <div class="filter-footer">
+          <span id="catalog-count" class="tnum" style="font-weight:700;color:var(--ink-2);">Mostrando 108 de 108 comidas</span>
+          <button type="button" class="btn btn-secondary btn-xs" id="btn-clear-filters">Limpiar filtros</button>
+        </div>
+      </div>
+
+      <div class="meals-grid" id="meals-grid"></div>
+    </section>
+
+    <!-- ================= SECCIÓN 3: ARMADOR DEL DÍA + LISTA ================= -->
+    <section id="tab-dia" class="tab-panel">
+      <div class="section-head">
+        <div>
+          <h2>Armador de Mi Día + Lista de Compras</h2>
+          <p id="dia-meta-note">Carga tu meta desde la Calculadora para ver tu progreso en vivo.</p>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button type="button" class="btn btn-soft btn-sm" id="btn-go-calc-from-dia">Ajustar meta</button>
+          <button type="button" class="btn btn-primary btn-sm" id="btn-sugerir-dia">✨ Sugerir día completo</button>
+        </div>
+      </div>
+
+      <div class="progress-grid" id="dia-progress"></div>
+
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px;">
+        <button type="button" class="btn btn-wa btn-sm" id="btn-copiar-dia">Copiar plan y lista (WhatsApp)</button>
+        <button type="button" class="btn btn-secondary btn-sm" id="btn-descargar-dia">Descargar lista (.txt)</button>
+        <button type="button" class="btn btn-secondary btn-sm" id="btn-print-dia">Imprimir</button>
+        <button type="button" class="btn btn-danger btn-sm" id="btn-limpiar-dia">Limpiar día</button>
+      </div>
+
+      <div class="dia-grid">
+        <div class="card">
+          <h3 style="margin:0 0 12px;font-size:1.05rem;font-weight:800;">Comidas de hoy</h3>
+          <div class="dia-list" id="dia-meals-list"></div>
+        </div>
+
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px;">
+            <h3 style="margin:0;font-size:1.05rem;font-weight:800;">Lista de compras consolidada</h3>
+            <div class="serv-group" role="group" aria-label="Multiplicador de días">
+              <button type="button" class="serv-btn active" data-shop-days="1">1 día</button>
+              <button type="button" class="serv-btn" data-shop-days="3">3 días</button>
+              <button type="button" class="serv-btn" data-shop-days="5">5 días</button>
+            </div>
+          </div>
+          <p style="margin:0 0 12px;font-size:0.78rem;color:var(--muted);">Los ingredientes repetidos se suman respetando si están en <strong>crudo</strong> o <strong>cocido</strong>.</p>
+          <div id="shop-list-wrap"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECCIÓN 4: EQUIVALENCIAS ================= -->
+    <section id="tab-equiv" class="tab-panel">
+      <div class="section-head">
+        <div>
+          <h2>Equivalencias Rápidas (Perú)</h2>
+          <p>¿No tienes pechuga de pollo o arroz? Cambia por otro alimento real manteniendo el mismo aporte del macronutriente principal.</p>
+        </div>
+      </div>
+
+      <div class="card card-tight" style="margin-bottom:18px;">
+        <div class="pill-row" style="margin-bottom:12px;">
+          <button type="button" class="pill-btn active" data-eq-tab="proteinas">Proteínas (~20 g P)</button>
+          <button type="button" class="pill-btn" data-eq-tab="carbohidratos">Carbohidratos (~25 g C)</button>
+          <button type="button" class="pill-btn" data-eq-tab="grasas">Grasas (~10 g G)</button>
+        </div>
+
+        <div class="equiv-controls">
+          <div class="field" style="flex:1;min-width:220px;">
+            <label for="eq-base-select" id="eq-group-label">Proteínas (~20 g de proteína)</label>
+            <select id="eq-base-select"></select>
+          </div>
+          <div class="field" style="width:140px;">
+            <label for="eq-qty">Cantidad (<span id="eq-unit-label">g</span>)</label>
+            <input type="number" id="eq-qty" min="1" step="5" value="90" />
+          </div>
+        </div>
+
+        <div class="note-box" id="eq-summary" style="margin-bottom:0;"></div>
+      </div>
+
+      <div class="equiv-grid" id="eq-grid"></div>
+
+      <div class="card card-tight" style="margin-top:18px;">
+        <h3 style="margin:0 0 8px;font-size:0.98rem;font-weight:800;">Regla de oro: peso en crudo vs. cocido</h3>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;font-size:0.83rem;color:var(--ink-2);">
+          <span class="tag-chip">Pollo/res: 100 g crudo ≈ 72–75 g cocido</span>
+          <span class="tag-chip">Arroz blanco: 100 g crudo ≈ 280–300 g cocido</span>
+          <span class="tag-chip">Quinua: 100 g cruda ≈ 270–290 g cocida</span>
+          <span class="tag-chip">Lentejas/frejol: 100 g seco ≈ 240–260 g cocido</span>
+          <span class="tag-chip">Fideos: 100 g crudo ≈ 230–250 g cocido</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECCIÓN 5: SUPLEMENTOS, MITOS Y CIENCIA ================= -->
+    <section id="tab-ciencia" class="tab-panel">
+      <div class="section-head">
+        <div>
+          <h2>Suplementos, Mitos y Base Científica</h2>
+          <p>Separamos la evidencia práctica del marketing. Ninguna marca altera esta guía.</p>
+        </div>
+        <span class="tag-chip" style="background:#F1F5F9;">Categoría patrocinable · Espacio Aliado</span>
+      </div>
+
+      <div class="card" style="margin-bottom:18px;">
+        <h3 style="margin:0 0 10px;font-size:1.1rem;font-weight:800;">Comparador práctico de proteínas en polvo</h3>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Tipo de proteína</th>
+                <th>Lactosa</th>
+                <th>Digestión</th>
+                <th>Velocidad</th>
+                <th>¿Cuándo conviene?</th>
+                <th>Precio relativo</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Whey Concentrada</strong></td>
+                <td>Baja–media</td>
+                <td>Buena (si toleras lácteos)</td>
+                <td>Rápida</td>
+                <td>Mejor relación precio/proteína para uso diario.</td>
+                <td>S/</td>
+              </tr>
+              <tr>
+                <td><strong>Whey Isolate (Aislada)</strong></td>
+                <td>Mínima / casi nula</td>
+                <td>Muy ligera</td>
+                <td>Muy rápida</td>
+                <td>Sensibles a la lactosa o definición muy ajustada.</td>
+                <td>S//</td>
+              </tr>
+              <tr>
+                <td><strong>Whey Hidrolizada</strong></td>
+                <td>Mínima</td>
+                <td>Muy ligera</td>
+                <td>Ultra rápida</td>
+                <td>Digestión muy delicada o atletas de doble turno.</td>
+                <td>S///</td>
+              </tr>
+              <tr>
+                <td><strong>Carne (Beef protein)</strong></td>
+                <td>Cero</td>
+                <td>Buena</td>
+                <td>Rápida</td>
+                <td>Alternativa sin lácteos (revisa si usa colágeno).</td>
+                <td>S//</td>
+              </tr>
+              <tr>
+                <td><strong>Albúmina de huevo</strong></td>
+                <td>Cero</td>
+                <td>Moderada (espuma al batir)</td>
+                <td>Media</td>
+                <td>Intolerantes a lácteos; buena para cocinar/batidos.</td>
+                <td>S/</td>
+              </tr>
+              <tr>
+                <td><strong>Vegetal (arveja / soya / tarwi)</strong></td>
+                <td>Cero</td>
+                <td>Buena–media</td>
+                <td>Media</td>
+                <td>Veganos o intolerantes; busca mezcla completa (ej. arveja + arroz).</td>
+                <td>S/–S//</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="two-col" style="margin-bottom:18px;">
+        <div class="card">
+          <h3 style="margin:0 0 12px;font-size:1.05rem;font-weight:800;">✅ Suplementos con respaldo sólido</h3>
+          <div class="supp-item">
+            <strong>Creatina monohidratada (3–5 g/día)</strong>
+            <p>El suplemento con más evidencia para fuerza, potencia y mantenimiento/ganancia de masa muscular. Úsala todos los días a cualquier hora.</p>
+          </div>
+          <div class="supp-item">
+            <strong>Cafeína (opcional: 3–6 mg/kg pre-entreno)</strong>
+            <p>Mejora rendimiento percibido y alerta. Evítala 6–8 horas antes de dormir para no sacrificar recuperación.</p>
+          </div>
+          <div class="supp-item">
+            <strong>Omega-3 (EPA + DHA)</strong>
+            <p>Útil si comes pescado azul (bonito, jurel, trucha, caballa) menos de 2 veces por semana.</p>
+          </div>
+          <div class="supp-item">
+            <strong>Vitamina D / Magnesio / Hierro (según necesidad)</strong>
+            <p>Solo si hay baja ingesta dietética o déficit confirmado en análisis de sangre.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 style="margin:0 0 12px;font-size:1.05rem;font-weight:800;">⚠️ Qué generalmente NO hace falta comprar</h3>
+          <div class="supp-item warn">
+            <strong>Quemadores agresivos o tés "detox"</strong>
+            <p>Sin déficit calórico no queman grasa real. Muchos solo suman cafeína cara, laxantes o pérdida temporal de agua.</p>
+          </div>
+          <div class="supp-item warn">
+            <strong>BCAA aislados</strong>
+            <p>Si ya alcanzas tu meta diaria de proteína completa (pollo, huevo, pescado, lácteos, whey o soya), los BCAA ya vienen incluidos.</p>
+          </div>
+          <div class="supp-item warn">
+            <strong>Colágeno para ganar músculo</strong>
+            <p>Puede apoyar piel o articulaciones en contextos específicos, pero tiene bajo perfil de aminoácidos esenciales (leucina) para hipertrofia.</p>
+          </div>
+          <div class="supp-item warn">
+            <strong>Mass gainers cargados de maltodextrina</strong>
+            <p>Un gainer casero (avena + leche + plátano + maní + whey) suele costar menos, tener más fibra y mejor saciedad.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:18px;">
+        <h3 style="margin:0 0 12px;font-size:1.08rem;font-weight:800;">Mitos frecuentes vs. Evidencia actual</h3>
+        <div id="mitos-accordion"></div>
+      </div>
+
+      <div class="card" style="background:linear-gradient(135deg,#FFFFFF 0%,#F0FDFA 100%);border-color:var(--accent-border);">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+          <h3 style="margin:0;font-size:1.05rem;font-weight:800;">Criterio Científico · Versión 2026</h3>
+          <span class="version-pill">Editable desde SCIENTIFIC_CONFIG</span>
+        </div>
+        <ul style="margin:0 0 10px;padding-left:18px;font-size:0.86rem;color:var(--ink-2);line-height:1.65;" id="sci-config-readout"></ul>
+        <p style="margin:0;font-size:0.78rem;color:var(--muted);">Referencias base: Mifflin et al. (1990) · Cunningham (1980) · Garthe et al. (2011) · Helms et al. (2023, <em>Sports Medicine - Open</em>) · Trommelen et al. (2023, <em>Cell Reports Medicine</em>) · Refalo, Trexler &amp; Helms (2025) · DRI / IOM Fibra.</p>
+      </div>
+    </section>
+
+    <!-- ================= SECCIÓN 6: FORO DIDÁCTICO ================= -->
+    <section id="tab-foro" class="tab-panel">
+      <div class="section-head">
+        <div>
+          <h2>Foro y Comunidad Didáctica</h2>
+          <p>Sin estrellas ni reseñas: deja tu experiencia, resuelve dudas de un plato, propón recetas o debate con evidencia.</p>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button type="button" class="btn btn-secondary btn-sm" id="btn-mod-toggle">Moderación</button>
+          <button type="button" class="btn btn-primary btn-sm" id="btn-new-thread">+ Nuevo aporte</button>
+        </div>
+      </div>
+
+      <div class="forum-status-bar" id="forum-status-bar">
+        <span id="forum-status-text"></span>
+        <button type="button" class="btn btn-secondary btn-xs" id="btn-fb-info">Cómo activar Firebase real</button>
+      </div>
+
+      <div class="note-box amber hidden" id="mod-bar" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span><strong>Modo Moderador activo:</strong> puedes fijar hilos, asignar <strong>Verificado ✓</strong> o eliminar spam.</span>
+        <button type="button" class="btn btn-secondary btn-xs" id="btn-export-proposals">Exportar propuestas (.json)</button>
+      </div>
+
+      <div class="card card-tight" style="margin-bottom:16px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
+          <div id="forum-type-pills" style="display:flex;flex-wrap:wrap;gap:6px;"></div>
+          <select id="forum-sort" aria-label="Ordenar hilos" style="padding:7px 10px;border:1px solid var(--line-strong);border-radius:8px;background:#fff;font-size:0.83rem;font-weight:600;">
+            <option value="recientes">Más recientes</option>
+            <option value="utiles">Más útiles</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="forum-list"></div>
+
+      <div class="note-box" style="margin-top:16px;margin-bottom:0;">
+        <strong>Aviso educativo:</strong> Este foro es un espacio colaborativo para aprender sobre comida y hábitos. Los comentarios no reemplazan evaluación médica ni prescripción nutricional individual para enfermedades o condiciones clínicas.
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div style="max-width:56ch;">
+          <strong style="color:var(--ink);font-size:0.95rem;">Nutrimundi · por LuisEntrenaPE</strong>
+          <p style="margin:6px 0 0;">Herramienta educativa gratuita basada en guías nutricionales vigentes (v2026) y alimentos comunes en Perú. No sustituye diagnóstico médico ni dietoterapia clínica personalizada.</p>
+        </div>
+        <div>
+          <div class="footer-links" style="margin-bottom:8px;">
+            <a href="#" data-open-alianzas>Alianzas y Publicidad</a>
+            <a data-wa-plan href="https://wa.me/51922370682" target="_blank" rel="noopener">Plan personalizado (WhatsApp)</a>
+          </div>
+          <div style="font-size:0.76rem;">WhatsApp directo: +51 922 370 682 · Lima, Perú</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Pill -->
+  <a class="wa-float" data-wa-plan href="https://wa.me/51922370682" target="_blank" rel="noopener" aria-label="Consultar plan personalizado por WhatsApp">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.07c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.37-.15-.19-1.18-1.57-1.18-2.99s.75-2.12 1.01-2.41c.27-.29.58-.36.77-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.15.07.15.12.32.02.51-.1.19-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.75 1.24 1.61 2 1.11.99 2.04 1.29 2.33 1.44.29.15.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.15.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.7-.17 1.38z"/></svg>
+    <span>¿Plan personalizado?</span>
+  </a>
+
+  <!-- Toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- ================= MODAL: RECETA DETALLE ================= -->
+  <div id="recipe-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="rm-title">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div>
+          <div id="rm-badge-row" style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:4px;"></div>
+          <h3 id="rm-title">Receta</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="recipe-modal" aria-label="Cerrar">×</button>
+      </div>
+      <div class="modal-body">
+        <div class="meal-macros" id="rm-macros" style="margin-bottom:12px;"></div>
+        <div class="meal-tags" id="rm-tags" style="margin-bottom:14px;"></div>
+
+        <h4 style="margin:0 0 6px;font-size:0.9rem;">Ingredientes (pesos en crudo / cocido / listo)</h4>
+        <ul class="ing-list" id="rm-ing"></ul>
+
+        <h4 style="margin:12px 0 6px;font-size:0.9rem;">Preparación paso a paso</h4>
+        <ol class="steps-list" id="rm-steps"></ol>
+
+        <h4 style="margin:12px 0 6px;font-size:0.9rem;">2 reemplazos rápidos</h4>
+        <ul style="padding-left:18px;margin:0 0 12px;font-size:0.86rem;color:var(--ink-2);" id="rm-swaps"></ul>
+
+        <p style="margin:0 0 10px;font-size:0.8rem;color:var(--muted);"><strong>Alérgenos presentes:</strong> <span id="rm-alergenos">—</span></p>
+        <div class="sponsor-card hidden" id="rm-aliado" style="margin-top:8px;padding:9px 12px;"></div>
+        <p style="margin:10px 0 0;font-size:0.72rem;color:var(--muted);">Base Nutrimundi · v2026 · Valores referenciales (INS/CENAN y USDA).</p>
+      </div>
+      <div class="modal-foot">
+        <button type="button" class="btn btn-primary" id="rm-btn-add">+ Agregar a mi día</button>
+        <button type="button" class="btn btn-soft" id="rm-btn-forum">¿Duda de este plato? Pregunta en el foro</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= MODAL: NUEVO APORTE FORO ================= -->
+  <div id="composer-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="fc-heading">
+    <div class="modal-dialog" style="max-width:560px;">
+      <div class="modal-head">
+        <h3 id="fc-heading">Nuevo aporte en el Foro</h3>
+        <button type="button" class="modal-close" data-close-modal="composer-modal" aria-label="Cerrar">×</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-grid">
+          <div class="field">
+            <label for="fc-author">Tu nombre o alias</label>
+            <input type="text" id="fc-author" maxlength="40" placeholder="Ej. Carla M." />
+          </div>
+          <div class="field">
+            <label for="fc-role">Rol</label>
+            <select id="fc-role">
+              <option value="Comunidad">Comunidad</option>
+              <option value="Estudiante">Estudiante de Nutrición</option>
+              <option value="Licenciado">Lic. en Nutrición</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label for="fc-type">Tipo de aporte</label>
+            <select id="fc-type">
+              <option value="Deja tu experiencia">Deja tu experiencia</option>
+              <option value="Duda de un plato">Duda de un plato</option>
+              <option value="Propón o agrega algo">Propón o agrega algo</option>
+              <option value="Debate / Aporte profesional">Debate / Aporte profesional</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label for="fc-meal">Plato relacionado (opcional)</label>
+            <select id="fc-meal"></select>
+          </div>
+          <div class="field full">
+            <label for="fc-title">Título breve</label>
+            <input type="text" id="fc-title" maxlength="110" placeholder="Ej. ¿Cómo guardar el chaufa integral para 3 días?" />
+          </div>
+          <div class="field full">
+            <label for="fc-body">Tu mensaje</label>
+            <textarea id="fc-body" rows="4" maxlength="1500" placeholder="Comparte tu pregunta, experiencia o sugerencia de receta..." ></textarea>
+          </div>
+        </div>
+        <p style="font-size:0.75rem;color:var(--muted);margin:10px 0 0;">Nota: el sello <strong>Verificado ✓</strong> se asigna únicamente desde moderación para proteger la confianza de la comunidad.</p>
+      </div>
+      <div class="modal-foot">
+        <button type="button" class="btn btn-secondary" data-close-modal="composer-modal">Cancelar</button>
+        <button type="button" class="btn btn-primary" id="btn-fc-submit">Publicar aporte</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= MODAL: ALIANZAS Y PUBLICIDAD ================= -->
+  <div id="alianzas-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="al-heading">
+    <div class="modal-dialog" style="max-width:580px;">
+      <div class="modal-head">
+        <h3 id="al-heading">Alianzas y Publicidad — Nutrimundi</h3>
+        <button type="button" class="modal-close" data-close-modal="alianzas-modal" aria-label="Cerrar">×</button>
+      </div>
+      <div class="modal-body">
+        <p style="margin-top:0;font-size:0.9rem;color:var(--ink-2);">Nutrimundi nació para ser gratuito y útil para cualquier persona en Perú. Lo sostenemos mediante espacios transparentes etiquetados siempre como <strong>"Aliado"</strong> — sin vender resultados falsos ni alterar fórmulas científicas.</p>
+        <ul style="padding-left:18px;font-size:0.87rem;color:var(--ink-2);line-height:1.65;">
+          <li><strong>Aliado del mes:</strong> tarjeta destacada justo debajo del resultado de la calculadora.</li>
+          <li><strong>Categoría patrocinada:</strong> mención discreta en <em>Suplementos y Ciencia</em>.</li>
+          <li><strong>Ingrediente o utensilio recomendado:</strong> enlace discreto junto a ítems clave en recetas y Lista de Compras (avena, yogur griego, mantequilla de maní, balanza digital).</li>
+          <li><strong>Próximamente · Directorio de nutricionistas:</strong> perfil verificado para profesionales colegiados.</li>
+        </ul>
+        <div class="note-box">¿Tienes una marca saludable, tienda de alimentos reales o consultorio de nutrición? Escríbeme directo y te paso métricas y tarifas.</div>
+      </div>
+      <div class="modal-foot">
+        <button type="button" class="btn btn-secondary" data-close-modal="alianzas-modal">Cerrar</button>
+        <a class="btn btn-wa" data-wa-brand href="https://wa.me/51922370682" target="_blank" rel="noopener">Escribir por WhatsApp (+51 922 370 682)</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= MODAL: MODERACIÓN PIN ================= -->
+  <div id="mod-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="mod-heading">
+    <div class="modal-dialog" style="max-width:380px;">
+      <div class="modal-head">
+        <h3 id="mod-heading">Acceso Moderador</h3>
+        <button type="button" class="modal-close" data-close-modal="mod-modal" aria-label="Cerrar">×</button>
+      </div>
+      <div class="modal-body">
+        <div class="field">
+          <label for="mod-pin-input">PIN de moderación</label>
+          <input type="password" id="mod-pin-input" placeholder="Ingresa tu PIN" inputmode="numeric" />
+          <span class="hint">PIN de demostración actual: <code>1234</code> (cámbialo en <code>app.js</code> antes de lanzar; para seguridad real usa Firebase Auth).</span>
+        </div>
+      </div>
+      <div class="modal-foot">
+        <button type="button" class="btn btn-primary btn-block" id="btn-mod-login">Entrar a moderación</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= MODAL: GUÍA FIREBASE ================= -->
+  <div id="fb-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="fb-heading">
+    <div class="modal-dialog" style="max-width:600px;">
+      <div class="modal-head">
+        <h3 id="fb-heading">Activar Foro en tiempo real (Firebase · S/ 0)</h3>
+        <button type="button" class="modal-close" data-close-modal="fb-modal" aria-label="Cerrar">×</button>
+      </div>
+      <div class="modal-body" style="font-size:0.86rem;color:var(--ink-2);">
+        <p style="margin-top:0;">Ahora mismo el foro corre en <strong>Modo Demo Local</strong> (los aportes solo los ves en tu navegador). Para que toda la comunidad se lea en vivo:</p>
+        <ol style="padding-left:18px;line-height:1.65;">
+          <li>Crea un proyecto gratis en <strong>console.firebase.google.com</strong> (Plan Spark S/ 0).</li>
+          <li>Activa <strong>Cloud Firestore</strong> y pega las reglas de <code>firestore.rules</code> (incluidas en el ZIP modular).</li>
+          <li>Registra una <strong>App Web</strong> y copia las credenciales en <code>firebase-config.js</code>.</li>
+          <li>Agrega los scripts SDK v10 compat de Firebase en el <code>&lt;head&gt;</code> y cambia <code>enabled: true</code>.</li>
+        </ol>
+        <pre class="code-box">&lt;script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"&gt;&lt;/script&gt;
+&lt;script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"&gt;&lt;/script&gt;</pre>
+        <p style="margin-bottom:0;font-size:0.78rem;color:var(--muted);">Tip de seguridad: no pongas contraseñas privadas en el HTML. Las reglas de Firestore evitan que un usuario se auto-verifique o fije hilos desde el navegador.</p>
+      </div>
+      <div class="modal-foot">
+        <button type="button" class="btn btn-primary btn-block" data-close-modal="fb-modal">Entendido</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./firebase-config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

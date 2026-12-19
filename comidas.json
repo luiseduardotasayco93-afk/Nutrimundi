@@ -1,0 +1,7768 @@
+[
+  {
+    "id": "DES-D1",
+    "nombre": "Tortilla de claras, espinaca y queso fresco ligero",
+    "categoria": "Desayunos",
+    "objetivo": "Definición",
+    "kcal": 258,
+    "proteina": 30,
+    "carbos": 12,
+    "grasas": 9,
+    "fibra": 3,
+    "tiempo": 10,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Rápido (<10 min)",
+      "Sin proteína en polvo",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Claras de huevo",
+        "qty": 200,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Huevo entero",
+        "qty": 1,
+        "unit": "und",
+        "estado": "crudo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Espinaca fresca",
+        "qty": 60,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Queso fresco descremado",
+        "qty": 40,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Tomate",
+        "qty": 70,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Pan integral (rebanada)",
+        "qty": 1,
+        "unit": "und",
+        "estado": "listo",
+        "grupo": "Carbohidratos y granos"
+      }
+    ],
+    "pasos": [
+      "Pica la espinaca y el tomate en cuadros pequeños.",
+      "Bate las claras con el huevo entero, sal y pimienta; añade el queso desmenuzado.",
+      "Cocina en sartén antiadherente a fuego medio 3 min por lado hasta cuajar y acompaña con el pan."
+    ],
+    "reemplazos": [
+      "¿Sin queso descremado? Usa 30 g de queso fresco normal y omite la yema.",
+      "¿Sin pan? Cambia por 80 g de camote sancochado."
+    ],
+    "alergenos": [
+      "Huevo",
+      "Lácteos",
+      "Gluten"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "DES-D2",
+    "nombre": "Huevos revueltos con champiñones y tostada integral",
+    "categoria": "Desayunos",
+    "objetivo": "Definición",
+    "kcal": 315,
+    "proteina": 25,
+    "carbos": 20,
+    "grasas": 14,
+    "fibra": 4,
+    "tiempo": 10,
+    "costo": "S/",
+    "tags": [
+      "Rápido (<10 min)",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Huevo entero",
+        "qty": 2,
+        "unit": "und",
+        "estado": "crudo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Claras de huevo",
+        "qty": 100,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Champiñones frescos",
+        "qty": 100,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Cebolla china",
+        "qty": 20,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Pan integral (rebanada)",
+        "qty": 1,
+        "unit": "und",
+        "estado": "listo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Aceite de oliva",
+        "qty": 4,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Lamina los champiñones y saltéalos 3 min con el aceite y cebolla china.",
+      "Vierte los huevos y claras batidos, mueve suave con espátula hasta dejar cremoso.",
+      "Sirve sobre la tostada integral con pimienta negra."
+    ],
+    "reemplazos": [
+      "¿Sin champiñones? Reemplaza por 80 g de tomate y pimiento picado.",
+      "Más proteína: suma 30 g de pechuga de pavita picada."
+    ],
+    "alergenos": [
+      "Huevo",
+      "Gluten"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "DES-D3",
+    "nombre": "Panqueques ligeros de avena, claras y canela (sin azúcar)",
+    "categoria": "Desayunos",
+    "objetivo": "Definición",
+    "kcal": 298,
+    "proteina": 25,
+    "carbos": 38,
+    "grasas": 4.5,
+    "fibra": 6,
+    "tiempo": 12,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Alto en fibra",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Avena en hojuelas",
+        "qty": 50,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Claras de huevo",
+        "qty": 180,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Plátano de seda",
+        "qty": 60,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Canela en polvo",
+        "qty": 2,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Esencia de vainilla",
+        "qty": 3,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Licúa la avena, las claras, el plátano, canela, vainilla y chorrito de agua.",
+      "Deja reposar 2 minutos para que espese ligeramente.",
+      "Cocina en sartén antiadherente a fuego bajo 2 min por lado sin aceite."
+    ],
+    "reemplazos": [
+      "¿Quieres más firmeza? Cambia 20 g de avena por 1/2 scoop de whey.",
+      "¿Sin plátano? Usa 80 g de manzana rallada y stevia al gusto."
+    ],
+    "alergenos": [
+      "Huevo",
+      "Gluten"
+    ],
+    "aliadoKey": "avena",
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "DES-D4",
+    "nombre": "Bowl de yogur griego 0% con fresas y chía",
+    "categoria": "Desayunos",
+    "objetivo": "Definición",
+    "kcal": 250,
+    "proteina": 26,
+    "carbos": 20,
+    "grasas": 6.5,
+    "fibra": 6.5,
+    "tiempo": 5,
+    "costo": "S//",
+    "tags": [
+      "Rápido (<10 min)",
+      "Sin proteína en polvo",
+      "Alto en fibra",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Yogur griego 0% sin azúcar",
+        "qty": 220,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Fresas frescas",
+        "qty": 120,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Semillas de chía",
+        "qty": 12,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Avena en hojuelas",
+        "qty": 10,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Stevia o canela",
+        "qty": 1,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Sirve el yogur griego en un bowl frío y endulza ligeramente si deseas.",
+      "Añade las semillas de chía, mezcla y reposa 3 min.",
+      "Decora con fresas laminadas y la avena por encima."
+    ],
+    "reemplazos": [
+      "¿Sin fresas? Usa 100 g de papaya o arándanos.",
+      "¿Sin lactosa? Usa yogur griego deslactosado 0% o yogur de soya alto en proteína."
+    ],
+    "alergenos": [
+      "Lácteos",
+      "Gluten"
+    ],
+    "aliadoKey": "yogur_griego",
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "DES-D5",
+    "nombre": "Omelette de pechuga de pavita, tomate y palta medida",
+    "categoria": "Desayunos",
+    "objetivo": "Definición",
+    "kcal": 325,
+    "proteina": 29,
+    "carbos": 10,
+    "grasas": 18.5,
+    "fibra": 4,
+    "tiempo": 10,
+    "costo": "S//",
+    "tags": [
+      "Rápido (<10 min)",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Huevo entero",
+        "qty": 2,
+        "unit": "und",
+        "estado": "crudo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Claras de huevo",
+        "qty": 100,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Pechuga de pavita en láminas",
+        "qty": 60,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Tomate",
+        "qty": 70,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Palta fuerte",
+        "qty": 40,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      }
+    ],
+    "pasos": [
+      "Bate los huevos con las claras, sal y orégano; vierte en sartén caliente.",
+      "Cuando empiece a cuajar, agrega la pavita picada y el tomate en cubos.",
+      "Dobla el omelette, emplata y acompaña con la palta medida."
+    ],
+    "reemplazos": [
+      "¿Sin pavita? Usa 60 g de pollo deshilachado cocido.",
+      "¿Sin palta? Usa 5 aceitunas verdes picadas."
+    ],
+    "alergenos": [
+      "Huevo"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "DES-D6",
+    "nombre": "Pudín salado de avena con atún y cebolla china",
+    "categoria": "Desayunos",
+    "objetivo": "Definición",
+    "kcal": 332,
+    "proteina": 31,
+    "carbos": 34,
+    "grasas": 6.5,
+    "fibra": 5.5,
+    "tiempo": 10,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Rápido (<10 min)",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Alto en fibra",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Avena en hojuelas",
+        "qty": 45,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Atún en agua escurrido",
+        "qty": 100,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Claras de huevo",
+        "qty": 60,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Cebolla china",
+        "qty": 25,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Agua o caldo ligero",
+        "qty": 200,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Aceite de ajonjolí o oliva",
+        "qty": 3,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Cocina la avena con el agua y pizca de sal 4 min moviendo constante.",
+      "Incorpora las claras sin dejar de batir 1 min para dar textura cremosa.",
+      "Apaga el fuego y sirve con el atún escurrido, cebolla china y el toque de aceite."
+    ],
+    "reemplazos": [
+      "¿Sin atún? Usa 2 huevos sancochados picados o 80 g de pollo.",
+      "Añade kion rallado y sillao bajo en sodio para sabor oriental."
+    ],
+    "alergenos": [
+      "Pescado",
+      "Huevo",
+      "Gluten"
+    ],
+    "aliadoKey": "avena",
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "DES-M1",
+    "nombre": "Panqueques de avena, plátano y queso llanero rallado",
+    "categoria": "Desayunos",
+    "objetivo": "Mantenimiento",
+    "kcal": 595,
+    "proteina": 30,
+    "carbos": 69,
+    "grasas": 22,
+    "fibra": 9,
+    "tiempo": 12,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Peruano clásico",
+      "Sin proteína en polvo",
+      "Alto en fibra",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Avena en hojuelas",
+        "qty": 60,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Huevo entero",
+        "qty": 2,
+        "unit": "und",
+        "estado": "crudo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Plátano de seda",
+        "qty": 100,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Leche semidescremada sin lactosa",
+        "qty": 100,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Queso llanero rallado",
+        "qty": 30,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Esencia de vainilla",
+        "qty": 3,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Licúa la avena, el plátano, huevos, leche y vainilla hasta lograr masa pareja.",
+      "Incorpora el queso llanero rallado y mezcla suave con cuchara.",
+      "Cocina sin aceite en sartén antiadherente 2 min por lado a fuego medio-bajo."
+    ],
+    "reemplazos": [
+      "¿Sin queso llanero? Cambia por 40 g de queso fresco pasteurizado.",
+      "¿Sin lactosa total? Usa bebida de soya sin azúcar y 1 clara extra."
+    ],
+    "alergenos": [
+      "Huevo",
+      "Lácteos",
+      "Gluten"
+    ],
+    "aliadoKey": "avena",
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "DES-M2",
+    "nombre": "Pan integral con pollo deshilachado, palta y huevo sancochado",
+    "categoria": "Desayunos",
+    "objetivo": "Mantenimiento",
+    "kcal": 495,
+    "proteina": 35,
+    "carbos": 38,
+    "grasas": 22,
+    "fibra": 7.5,
+    "tiempo": 10,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Rápido (<10 min)",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Apto para táper",
+      "Alto en fibra",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Pan integral (rebanadas)",
+        "qty": 2,
+        "unit": "und",
+        "estado": "listo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Pechuga de pollo cocida",
+        "qty": 80,
+        "unit": "g",
+        "estado": "cocido",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Huevo entero",
+        "qty": 1,
+        "unit": "und",
+        "estado": "cocido",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Palta fuerte",
+        "qty": 60,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Limón y sal",
+        "qty": 10,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      }
+    ],
+    "pasos": [
+      "Aplasta la palta con limón, sal y pimienta sobre las rebanadas de pan.",
+      "Coloca el pollo deshilachado y encima el huevo sancochado en rodajas.",
+      "Arma el sándwich y acompaña con infusión o café sin azúcar."
+    ],
+    "reemplazos": [
+      "¿Sin pollo? Reemplaza por 100 g de atún al agua escurrido.",
+      "Si vas en táper, lleva la palta aparte con limón para que no se oxide."
+    ],
+    "alergenos": [
+      "Huevo",
+      "Gluten"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "DES-M3",
+    "nombre": "Bowl de quinua cocida con manzana, nueces y yogur natural",
+    "categoria": "Desayunos",
+    "objetivo": "Mantenimiento",
+    "kcal": 465,
+    "proteina": 22,
+    "carbos": 62,
+    "grasas": 15,
+    "fibra": 7,
+    "tiempo": 10,
+    "costo": "S//",
+    "tags": [
+      "Peruano clásico",
+      "Sin proteína en polvo",
+      "Alto en fibra",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Quinua blanca",
+        "qty": 180,
+        "unit": "g",
+        "estado": "cocido",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Yogur griego natural",
+        "qty": 150,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Manzana delicia",
+        "qty": 120,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Nueces picadas",
+        "qty": 18,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Canela en polvo",
+        "qty": 2,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Coloca la quinua tibia o fría en un bowl con la manzana picada en cubos.",
+      "Añade el yogur griego natural y canela.",
+      "Corona con las nueces picadas."
+    ],
+    "reemplazos": [
+      "¿Sin quinua? Usa 60 g de avena cocida en agua.",
+      "¿Sin nueces? Usa 18 g de pecanas o almendras."
+    ],
+    "alergenos": [
+      "Lácteos",
+      "Frutos secos"
+    ],
+    "aliadoKey": "yogur_griego",
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "DES-M4",
+    "nombre": "Huevos a la inglesa con camote dorado y tomate en rodajas",
+    "categoria": "Desayunos",
+    "objetivo": "Mantenimiento",
+    "kcal": 475,
+    "proteina": 24,
+    "carbos": 48,
+    "grasas": 20,
+    "fibra": 6,
+    "tiempo": 15,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Peruano clásico",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Huevo entero",
+        "qty": 3,
+        "unit": "und",
+        "estado": "crudo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Camote amarillo",
+        "qty": 180,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Tomate",
+        "qty": 90,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Aceite de oliva",
+        "qty": 5,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Perejil picado",
+        "qty": 5,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      }
+    ],
+    "pasos": [
+      "Sancocha o hornea el camote en rodajas; dóralo 2 min en sartén o airfryer.",
+      "Cocina los 3 huevos a la inglesa (yema cremosa o cocida a tu gusto) en el aceite.",
+      "Sirve con tomate en rodajas, sal de maras y perejil."
+    ],
+    "reemplazos": [
+      "¿Sin camote? Cambia por 170 g de papa amarilla sancochada.",
+      "Más proteína: suma 2 claras o 40 g de pavita."
+    ],
+    "alergenos": [
+      "Huevo"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "DES-M5",
+    "nombre": "Avena cremosa de olla con cacao y arándanos",
+    "categoria": "Desayunos",
+    "objetivo": "Mantenimiento",
+    "kcal": 485,
+    "proteina": 25,
+    "carbos": 65,
+    "grasas": 13.5,
+    "fibra": 9,
+    "tiempo": 12,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Alto en fibra",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Avena en hojuelas",
+        "qty": 65,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Leche sin lactosa",
+        "qty": 200,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Whey proteína vainilla o cacao",
+        "qty": 15,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Suplementos"
+      },
+      {
+        "item": "Cacao puro en polvo",
+        "qty": 10,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Arándanos frescos",
+        "qty": 70,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Semillas de chía",
+        "qty": 10,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Hierve la leche con la avena, cacao y chía 5 min a fuego bajo moviendo bien.",
+      "Retira del fuego, espera 1 min e integra la proteína disuelta en un chorrito de agua.",
+      "Sirve en bowl con arándanos frescos encima."
+    ],
+    "reemplazos": [
+      "¿Sin proteína en polvo? Cocina con 120 g de claras batidas al final a fuego mínimo.",
+      "¿Sin arándanos? Usa medio plátano en rodajas."
+    ],
+    "alergenos": [
+      "Lácteos",
+      "Gluten"
+    ],
+    "aliadoKey": "avena",
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "DES-M6",
+    "nombre": "Tamalito de choclo con huevo revuelto y criolla ligera",
+    "categoria": "Desayunos",
+    "objetivo": "Mantenimiento",
+    "kcal": 490,
+    "proteina": 23,
+    "carbos": 56,
+    "grasas": 19,
+    "fibra": 5.5,
+    "tiempo": 10,
+    "costo": "S/",
+    "tags": [
+      "Peruano clásico",
+      "Rápido (<10 min)",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Tamalito verde o de choclo",
+        "qty": 1,
+        "unit": "und",
+        "estado": "cocido",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Huevo entero",
+        "qty": 2,
+        "unit": "und",
+        "estado": "crudo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Claras de huevo",
+        "qty": 80,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Cebolla roja",
+        "qty": 40,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Tomate y limón",
+        "qty": 60,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      }
+    ],
+    "pasos": [
+      "Calienta el tamalito al vapor o microondas 2 min.",
+      "Revuelve los huevos con las claras y pizca de sal en sartén antiadherente.",
+      "Prepara una criolla rápida (cebolla pluma, tomate, limón y culantro) y sirve junto."
+    ],
+    "reemplazos": [
+      "¿Sin tamalito? Usa 150 g de choclo desgranado cocido con 30 g de queso fresco.",
+      "Evita exceso de aceite al calentar el tamal."
+    ],
+    "alergenos": [
+      "Huevo"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "DES-V1",
+    "nombre": "Tostadas francesas proteicas con mantequilla de maní y plátano",
+    "categoria": "Desayunos",
+    "objetivo": "Volumen",
+    "kcal": 785,
+    "proteina": 39,
+    "carbos": 98,
+    "grasas": 25,
+    "fibra": 10,
+    "tiempo": 15,
+    "costo": "S//",
+    "tags": [
+      "Alto en fibra",
+      "Dulce",
+      "Sin proteína en polvo"
+    ],
+    "ingredientes": [
+      {
+        "item": "Pan integral (rebanadas)",
+        "qty": 4,
+        "unit": "und",
+        "estado": "listo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Huevo entero",
+        "qty": 2,
+        "unit": "und",
+        "estado": "crudo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Claras de huevo",
+        "qty": 100,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Leche entera",
+        "qty": 100,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Mantequilla de maní natural",
+        "qty": 25,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Plátano de seda",
+        "qty": 120,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Miel de abeja",
+        "qty": 15,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Bate los huevos, claras, leche y canela en un plato hondo; remoja las rebanadas.",
+      "Dora cada tostada 2 min por lado en sartén antiadherente.",
+      "Unta la mantequilla de maní, cubre con plátano en rodajas y rocía la miel."
+    ],
+    "reemplazos": [
+      "¿Sin lactosa? Usa leche sin lactosa o bebida de soya.",
+      "¿Más calorías limpias? Suma 10 g de pecanas picadas."
+    ],
+    "alergenos": [
+      "Huevo",
+      "Lácteos",
+      "Gluten",
+      "Maní"
+    ],
+    "aliadoKey": "mantequilla_mani",
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "DES-V2",
+    "nombre": "Pan con chicharrón de pechuga en freidora, camote y palta",
+    "categoria": "Desayunos",
+    "objetivo": "Volumen",
+    "kcal": 745,
+    "proteina": 48,
+    "carbos": 72,
+    "grasas": 28,
+    "fibra": 8.5,
+    "tiempo": 22,
+    "costo": "S//",
+    "tags": [
+      "Peruano clásico",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Pechuga de pollo",
+        "qty": 160,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Camote amarillo",
+        "qty": 180,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Pan francés o ciabatta",
+        "qty": 2,
+        "unit": "und",
+        "estado": "listo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Palta fuerte",
+        "qty": 70,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Aceite de oliva",
+        "qty": 8,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Sarsa criolla (cebolla y limón)",
+        "qty": 50,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      }
+    ],
+    "pasos": [
+      "Corta la pechuga en cubos, marina con ajo, sillao, pimienta y 1 cdta de aceite; cocina en airfryer a 190°C por 12–14 min.",
+      "Hornea o fríe en airfryer las rodajas de camote hasta dorar.",
+      "Rellena el pan con el pollo crocante, camote, palta laminada y sarsa criolla."
+    ],
+    "reemplazos": [
+      "¿Sin freidora de aire? Dora la pechuga en sartén tapada con poquito aceite.",
+      "¿Prefieres más fibra? Usa pan integral artesanal."
+    ],
+    "alergenos": [
+      "Gluten",
+      "Soya"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "DES-V3",
+    "nombre": "Bowl energético de avena, leche entera, pasas y almendras",
+    "categoria": "Desayunos",
+    "objetivo": "Volumen",
+    "kcal": 760,
+    "proteina": 38,
+    "carbos": 95,
+    "grasas": 25,
+    "fibra": 11,
+    "tiempo": 10,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Rápido (<10 min)",
+      "Alto en fibra",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Avena en hojuelas",
+        "qty": 90,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Leche entera",
+        "qty": 300,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Whey proteína vainilla",
+        "qty": 25,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Suplementos"
+      },
+      {
+        "item": "Pasas rubias o negras",
+        "qty": 35,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Almendras",
+        "qty": 25,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Plátano de seda",
+        "qty": 80,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      }
+    ],
+    "pasos": [
+      "Cocina la avena en la leche entera 5 min hasta quedar cremosa.",
+      "Baja el fuego, agrega las pasas y mezcla la proteína disuelta en un poco de agua tibia.",
+      "Sirve con el plátano en rodajas y las almendras enteras o picadas."
+    ],
+    "reemplazos": [
+      "¿Sin whey? Usa 2 huevos revueltos aparte para completar proteína.",
+      "¿Sin almendras? Cambia por 25 g de maní tostado sin sal."
+    ],
+    "alergenos": [
+      "Lácteos",
+      "Gluten",
+      "Frutos secos"
+    ],
+    "aliadoKey": "avena",
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "DES-V4",
+    "nombre": "Omelette doble (3 huevos) con queso edam, pavo y pan campesino",
+    "categoria": "Desayunos",
+    "objetivo": "Volumen",
+    "kcal": 730,
+    "proteina": 44,
+    "carbos": 52,
+    "grasas": 38,
+    "fibra": 5,
+    "tiempo": 12,
+    "costo": "S//",
+    "tags": [
+      "Sin proteína en polvo",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Huevo entero",
+        "qty": 3,
+        "unit": "und",
+        "estado": "crudo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Queso edam en láminas",
+        "qty": 40,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Pechuga de pavo o pollo",
+        "qty": 60,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Pan campesino integral",
+        "qty": 100,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Palta fuerte",
+        "qty": 50,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Aceite de oliva",
+        "qty": 5,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Bate los 3 huevos con sal y pimienta; cocina en el aceite de oliva a fuego medio.",
+      "Rellena con queso edam y pechuga de pavo, dobla y deja fundir 1 min.",
+      "Sirve junto al pan campesino tostado y palta en láminas."
+    ],
+    "reemplazos": [
+      "¿Sin queso edam? Usa 50 g de queso fresco serrano o mozzarella.",
+      "¿Sin pan campesino? Cambia por 220 g de papa dorada al horno."
+    ],
+    "alergenos": [
+      "Huevo",
+      "Lácteos",
+      "Gluten"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "DES-V5",
+    "nombre": "Quinua salada con lomo de res magro salteado y huevo montado",
+    "categoria": "Desayunos",
+    "objetivo": "Volumen",
+    "kcal": 745,
+    "proteina": 51,
+    "carbos": 76,
+    "grasas": 25,
+    "fibra": 8,
+    "tiempo": 20,
+    "costo": "S///",
+    "tags": [
+      "Peruano clásico",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Alto en fibra",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Quinua cocida",
+        "qty": 280,
+        "unit": "g",
+        "estado": "cocido",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Lomo o bife magro de res",
+        "qty": 130,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Huevo entero",
+        "qty": 2,
+        "unit": "und",
+        "estado": "crudo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Cebolla y tomate",
+        "qty": 90,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Aceite de oliva",
+        "qty": 10,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Saltea el lomo en tiras con sal, pimienta, ajo y la mitad del aceite; retira.",
+      "Agrega cebolla, tomate y la quinua cocida con sillao ligero; saltea 2 min.",
+      "Fríe los 2 huevos a la plancha en el aceite restante y monta encima."
+    ],
+    "reemplazos": [
+      "¿Sin res? Usa 140 g de pechuga de pollo o muslo deshuesado.",
+      "Perfecto para mañanas de mucho entrenamiento o turnos largos."
+    ],
+    "alergenos": [
+      "Huevo",
+      "Soya"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "DES-V6",
+    "nombre": "Waffles caseros de avena, whey, miel de abeja y fresas",
+    "categoria": "Desayunos",
+    "objetivo": "Volumen",
+    "kcal": 710,
+    "proteina": 41,
+    "carbos": 90,
+    "grasas": 20,
+    "fibra": 9.5,
+    "tiempo": 15,
+    "costo": "S//",
+    "tags": [
+      "Alto en fibra",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Avena en hojuelas molida",
+        "qty": 90,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Whey proteína vainilla",
+        "qty": 30,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Suplementos"
+      },
+      {
+        "item": "Huevo entero",
+        "qty": 2,
+        "unit": "und",
+        "estado": "crudo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Leche entera sin lactosa",
+        "qty": 100,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Polvo de hornear",
+        "qty": 3,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Miel de abeja",
+        "qty": 25,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Fresas frescas",
+        "qty": 100,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      }
+    ],
+    "pasos": [
+      "Licúa avena, whey, huevos, leche y polvo de hornear hasta tener mezcla espesa.",
+      "Vierte en wafflera engrasada levemente (o sartén gruesa) y cocina 4–5 min.",
+      "Sirve con fresas frescas y miel de abeja."
+    ],
+    "reemplazos": [
+      "¿Sin wafflera? Hazlos como panqueques gruesos en sartén.",
+      "¿Más calorías? Añade 1 cda de mantequilla de maní."
+    ],
+    "alergenos": [
+      "Huevo",
+      "Lácteos",
+      "Gluten"
+    ],
+    "aliadoKey": "avena",
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "ALM-D1",
+    "nombre": "Pechuga a la plancha con ensalada fresca y papa sancochada",
+    "categoria": "Almuerzos",
+    "objetivo": "Definición",
+    "kcal": 415,
+    "proteina": 45,
+    "carbos": 36,
+    "grasas": 9,
+    "fibra": 5.5,
+    "tiempo": 18,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Peruano clásico",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Apto para táper",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Pechuga de pollo",
+        "qty": 180,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Papa blanca",
+        "qty": 180,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Lechuga, pepino y tomate",
+        "qty": 180,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Aceite de oliva",
+        "qty": 6,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Limón y ajo",
+        "qty": 15,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      }
+    ],
+    "pasos": [
+      "Sazona la pechuga con ajo, sal, pimienta y limón; cocina a la plancha 4 min por lado.",
+      "Sancocha la papa en agua con sal hasta quedar suave (15 min).",
+      "Sirve con ensalada fresca aliñada con aceite de oliva y limón."
+    ],
+    "reemplazos": [
+      "¿Sin pollo? Cambia por 200 g de filete de pescado magro.",
+      "¿Sin papa? Usa 150 g de camote sancochado."
+    ],
+    "alergenos": [
+      "Ninguno"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "ALM-D2",
+    "nombre": "Ceviche de pescado blanco con camote y choclo medido",
+    "categoria": "Almuerzos",
+    "objetivo": "Definición",
+    "kcal": 410,
+    "proteina": 40,
+    "carbos": 44,
+    "grasas": 6.5,
+    "fibra": 5.5,
+    "tiempo": 15,
+    "costo": "S//",
+    "tags": [
+      "Peruano clásico",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Filete de pescado blanco (perico/corvina)",
+        "qty": 200,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Camote amarillo",
+        "qty": 100,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Choclo desgranado",
+        "qty": 90,
+        "unit": "g",
+        "estado": "cocido",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Cebolla roja y ají limo",
+        "qty": 60,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Jugo de limón",
+        "qty": 80,
+        "unit": "ml",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Cancha tostada",
+        "qty": 12,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Carbohidratos y granos"
+      }
+    ],
+    "pasos": [
+      "Corta el pescado bien fresco en cubos de 2 cm y sazona con sal y ají limo.",
+      "Agrega el jugo de limón recién exprimido y culantro picado; mezcla suave.",
+      "Sirve al instante con cebolla pluma, camote y choclo cocidos."
+    ],
+    "reemplazos": [
+      "¿Prefieres más económico? Usa filete de bonito fresco (suma algo de omega-3).",
+      "Evita comer cancha extra si controlas calorías estrictas."
+    ],
+    "alergenos": [
+      "Pescado"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "ALM-D3",
+    "nombre": "Estofado ligero de pavita con arvejas y zanahoria",
+    "categoria": "Almuerzos",
+    "objetivo": "Definición",
+    "kcal": 440,
+    "proteina": 43,
+    "carbos": 44,
+    "grasas": 9,
+    "fibra": 8.5,
+    "tiempo": 28,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Peruano clásico",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Apto para táper",
+      "Alto en fibra",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Pechuga de pavita",
+        "qty": 180,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Papa blanca",
+        "qty": 160,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Arvejas verdes",
+        "qty": 60,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Zanahoria",
+        "qty": 80,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Cebolla, tomate licuado y ajo",
+        "qty": 100,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Aceite vegetal",
+        "qty": 5,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Dora la pavita en cubos con ajo, cebolla, tomate licuado y comino en el aceite.",
+      "Agrega agua/caldo, papa en cubos, zanahoria y arvejas.",
+      "Cocina tapado a fuego medio 20 min hasta espesar ligeramente."
+    ],
+    "reemplazos": [
+      "¿Sin pavita? Usa 180 g de pechuga de pollo sin piel.",
+      "Sirve con ensalada verde extra para mayor saciedad."
+    ],
+    "alergenos": [
+      "Ninguno"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "ALM-D4",
+    "nombre": "Sudado de pescado magro con yuca medida y tomate",
+    "categoria": "Almuerzos",
+    "objetivo": "Definición",
+    "kcal": 415,
+    "proteina": 40,
+    "carbos": 42,
+    "grasas": 7.5,
+    "fibra": 4.5,
+    "tiempo": 22,
+    "costo": "S//",
+    "tags": [
+      "Peruano clásico",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Filete de pescado magro (tollo/perico)",
+        "qty": 200,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Yuca",
+        "qty": 130,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Tomate en gajos",
+        "qty": 120,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Cebolla roja en gajos",
+        "qty": 70,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Aceite de oliva",
+        "qty": 5,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Chicha de jora o vino blanco (opcional)",
+        "qty": 40,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Coloca cebolla, tomate, ají amarillo molido, ajo y aceite en olla amplia.",
+      "Acomoda el pescado encima, añade la chicha o caldo y cocina tapado 10 min.",
+      "Acompaña con la yuca previamente sancochada y culantro picado."
+    ],
+    "reemplazos": [
+      "¿Sin yuca? Cambia por 180 g de papa blanca sancochada.",
+      "Ajusta sal con cuidado si usas cubito o caldo."
+    ],
+    "alergenos": [
+      "Pescado"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "ALM-D5",
+    "nombre": "Bowl de lentejas con huevo sancochado, pepino y atún al agua",
+    "categoria": "Almuerzos",
+    "objetivo": "Definición",
+    "kcal": 455,
+    "proteina": 44,
+    "carbos": 41,
+    "grasas": 11.5,
+    "fibra": 11.5,
+    "tiempo": 10,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Rápido (<10 min)",
+      "Peruano clásico",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Apto para táper",
+      "Alto en fibra",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Lentejas cocidas",
+        "qty": 190,
+        "unit": "g",
+        "estado": "cocido",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Atún en agua escurrido",
+        "qty": 110,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Huevo entero",
+        "qty": 1,
+        "unit": "und",
+        "estado": "cocido",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Pepino y tomate",
+        "qty": 120,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Limón y sal",
+        "qty": 15,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Aceite de oliva",
+        "qty": 5,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "En un bowl mezcla las lentejas cocidas (frías o tibias) con pepino y tomate en cubos.",
+      "Incorpora el atún escurrido y el huevo sancochado en cuartos.",
+      "Aliña con limón, sal, pimienta y aceite de oliva."
+    ],
+    "reemplazos": [
+      "¿Sin atún? Usa 120 g de pollo deshilachado.",
+      "Si tienes digestión sensible, usa 130 g de lentejas y suma arroz o papa."
+    ],
+    "alergenos": [
+      "Pescado",
+      "Huevo"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "ALM-D6",
+    "nombre": "Saltado ligero de pollo con vainitas y quinua graneada",
+    "categoria": "Almuerzos",
+    "objetivo": "Definición",
+    "kcal": 440,
+    "proteina": 42,
+    "carbos": 42,
+    "grasas": 9.5,
+    "fibra": 7,
+    "tiempo": 18,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Peruano clásico",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Apto para táper",
+      "Alto en fibra",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Pechuga de pollo",
+        "qty": 160,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Quinua cocida",
+        "qty": 160,
+        "unit": "g",
+        "estado": "cocido",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Vainitas frescas",
+        "qty": 100,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Cebolla roja y tomate",
+        "qty": 110,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Sillao bajo en sodio y vinagre",
+        "qty": 15,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Aceite de oliva",
+        "qty": 5,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Blanquea las vainitas 4 min en agua caliente; escurre.",
+      "Saltea el pollo en tiras a fuego alto con el aceite, luego añade cebolla, vainitas, tomate, sillao y vinagre.",
+      "Sirve con quinua graneada y culantro picado."
+    ],
+    "reemplazos": [
+      "¿Sin quinua? Cambia por 140 g de arroz integral cocido.",
+      "Añade ají amarillo en tiras para más aroma criollo."
+    ],
+    "alergenos": [
+      "Soya"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "ALM-M1",
+    "nombre": "Lomo saltado casero (res magra) con papas al horno y quinua",
+    "categoria": "Almuerzos",
+    "objetivo": "Mantenimiento",
+    "kcal": 605,
+    "proteina": 45,
+    "carbos": 62,
+    "grasas": 18,
+    "fibra": 8,
+    "tiempo": 25,
+    "costo": "S///",
+    "tags": [
+      "Peruano clásico",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Alto en fibra",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Lomo o cadera magra de res",
+        "qty": 160,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Papa amarilla o blanca",
+        "qty": 180,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Quinua cocida",
+        "qty": 150,
+        "unit": "g",
+        "estado": "cocido",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Cebolla roja y tomate",
+        "qty": 130,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Aceite de oliva",
+        "qty": 10,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Sillao y vinagre tinto",
+        "qty": 20,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Corta las papas en bastones, mezcla con la mitad del aceite y hornea o usa airfryer 18 min a 200°C.",
+      "Saltea la carne en tiras a fuego muy alto 2 min con el aceite restante, suma cebolla, ají amarillo, tomate, sillao y vinagre.",
+      "Sirve inmediatamente con las papas doradas y quinua cocida."
+    ],
+    "reemplazos": [
+      "¿Más económico? Usa 160 g de pollo en tiras.",
+      "¿Sin quinua? Cambia por 140 g de arroz cocido."
+    ],
+    "alergenos": [
+      "Soya"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "ALM-M2",
+    "nombre": "Ají de gallina fit (pechuga + leche light) con huevo y papa amarilla",
+    "categoria": "Almuerzos",
+    "objetivo": "Mantenimiento",
+    "kcal": 580,
+    "proteina": 46,
+    "carbos": 54,
+    "grasas": 18,
+    "fibra": 6.5,
+    "tiempo": 25,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Peruano clásico",
+      "Sin proteína en polvo",
+      "Apto para táper",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Pechuga de pollo cocida",
+        "qty": 140,
+        "unit": "g",
+        "estado": "cocido",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Papa amarilla",
+        "qty": 200,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Huevo entero",
+        "qty": 1,
+        "unit": "und",
+        "estado": "cocido",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Leche evaporada light",
+        "qty": 80,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Pan integral (rebanada)",
+        "qty": 1,
+        "unit": "und",
+        "estado": "listo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Pasta de ají amarillo y cebolla",
+        "qty": 60,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Nueces o pecanas molidas",
+        "qty": 8,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Licúa el pan remojado en leche evaporada light con las pecanas.",
+      "Sofríe ajo, cebolla y pasta de ají amarillo; agrega el pollo deshilachado y la crema licuada 5 min.",
+      "Sirve sobre papa amarilla sancochada con huevo duro en mitades."
+    ],
+    "reemplazos": [
+      "¿Sin lactosa? Usa leche evaporada light sin lactosa.",
+      "No sobre-recalientes el pollo para que quede jugoso en táper."
+    ],
+    "alergenos": [
+      "Lácteos",
+      "Gluten",
+      "Huevo",
+      "Frutos secos"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "ALM-M3",
+    "nombre": "Arroz integral chaufa de pollo con huevo y brócoli",
+    "categoria": "Almuerzos",
+    "objetivo": "Mantenimiento",
+    "kcal": 585,
+    "proteina": 44,
+    "carbos": 61,
+    "grasas": 16,
+    "fibra": 8,
+    "tiempo": 18,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Peruano clásico",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Apto para táper",
+      "Alto en fibra",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Pechuga de pollo",
+        "qty": 150,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Arroz integral cocido",
+        "qty": 220,
+        "unit": "g",
+        "estado": "cocido",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Huevo entero",
+        "qty": 2,
+        "unit": "und",
+        "estado": "crudo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Brócoli",
+        "qty": 100,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Cebolla china y kion",
+        "qty": 40,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Sillao bajo en sodio y aceite ajonjolí",
+        "qty": 18,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Saltea el pollo en cubos con kion rallado; retira. Cuaja el huevo en trozos.",
+      "Añade brócoli previamente cocido al vapor 3 min y el arroz integral frío.",
+      "Integra el pollo, sillao, cebolla china y aceite de ajonjolí a fuego alto."
+    ],
+    "reemplazos": [
+      "¿Sin arroz integral? Usa arroz blanco cocido (baja ~3 g de fibra).",
+      "¿Más proteína? Suma 80 g de langostinos o claras extra."
+    ],
+    "alergenos": [
+      "Huevo",
+      "Soya"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "ALM-M4",
+    "nombre": "Seco de res magra con frejoles y yuca sancochada",
+    "categoria": "Almuerzos",
+    "objetivo": "Mantenimiento",
+    "kcal": 630,
+    "proteina": 46,
+    "carbos": 69,
+    "grasas": 17,
+    "fibra": 13,
+    "tiempo": 35,
+    "costo": "S//",
+    "tags": [
+      "Peruano clásico",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Apto para táper",
+      "Alto en fibra",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Carne magra de res (asado/pecho limpio)",
+        "qty": 160,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Frejol canario cocido",
+        "qty": 180,
+        "unit": "g",
+        "estado": "cocido",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Yuca",
+        "qty": 130,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Culantro licuado, cebolla y ají amarillo",
+        "qty": 80,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Aceite vegetal",
+        "qty": 7,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Sella la carne en trozos con el aceite, cebolla, ajo, ají amarillo y culantro licuado.",
+      "Añade caldo o agua y cocina tapado hasta ablandar (puede ser en olla a presión 18 min).",
+      "Sirve acompañado de frejoles cocidos y yuca sancochada."
+    ],
+    "reemplazos": [
+      "¿Más rápido? Prepara la versión con 160 g de pollo sin piel (20 min).",
+      "¿Sin yuca? Sirve con 120 g de arroz blanco o papa sancochada."
+    ],
+    "alergenos": [
+      "Ninguno"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "ALM-M5",
+    "nombre": "Bonito a la plancha con puré de camote y zarza criolla",
+    "categoria": "Almuerzos",
+    "objetivo": "Mantenimiento",
+    "kcal": 555,
+    "proteina": 44,
+    "carbos": 53,
+    "grasas": 17,
+    "fibra": 6.5,
+    "tiempo": 18,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Peruano clásico",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Filete de bonito",
+        "qty": 190,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Camote amarillo",
+        "qty": 220,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Cebolla roja, tomate y limón",
+        "qty": 100,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Aceite de oliva",
+        "qty": 8,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Sancocha el camote 15 min y prénsalo con un chorrito de agua de cocción, sal y 1 cdta de aceite.",
+      "Sazona el bonito con sal, pimienta y comino; cocina a la plancha 3 min por lado.",
+      "Sirve con zarza criolla fresca encima."
+    ],
+    "reemplazos": [
+      "¿Sin bonito? Usa jurel o caballa fresca (excelente aporte de omega-3).",
+      "¿Sin camote? Reemplaza por 220 g de puré de papa con leche sin lactosa."
+    ],
+    "alergenos": [
+      "Pescado"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "ALM-M6",
+    "nombre": "Tallarines verdes ligeros (espinaca y queso fresco) con bistec",
+    "categoria": "Almuerzos",
+    "objetivo": "Mantenimiento",
+    "kcal": 605,
+    "proteina": 45,
+    "carbos": 58,
+    "grasas": 20,
+    "fibra": 6.5,
+    "tiempo": 22,
+    "costo": "S//",
+    "tags": [
+      "Peruano clásico",
+      "Sin proteína en polvo",
+      "Apto para táper",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Fideos tallarines integrales",
+        "qty": 70,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Bistec magro de res",
+        "qty": 150,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Espinaca y albahaca frescas",
+        "qty": 80,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Queso fresco pasteurizado",
+        "qty": 50,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Leche evaporada light",
+        "qty": 50,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Aceite de oliva",
+        "qty": 6,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Hierve los fideos al dente (8–10 min); guarda un chorrito del agua.",
+      "Licúa espinaca, albahaca blanqueadas, queso fresco, leche light y pizca de sal.",
+      "Mezcla la pasta con la salsa verde tibia y sirve junto al bistec a la plancha."
+    ],
+    "reemplazos": [
+      "¿Sin bistec? Cambia por 150 g de pechuga de pollo a la plancha.",
+      "¿Sin gluten? Usa pasta de arroz o legumbres."
+    ],
+    "alergenos": [
+      "Gluten",
+      "Lácteos"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "ALM-V1",
+    "nombre": "Arroz con pollo integral, muslo deshuesado y huancaína casera",
+    "categoria": "Almuerzos",
+    "objetivo": "Volumen",
+    "kcal": 810,
+    "proteina": 48,
+    "carbos": 86,
+    "grasas": 28,
+    "fibra": 9,
+    "tiempo": 30,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Peruano clásico",
+      "Sin proteína en polvo",
+      "Apto para táper",
+      "Alto en fibra",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Muslo de pollo sin piel deshuesado",
+        "qty": 190,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Arroz integral cocido",
+        "qty": 270,
+        "unit": "g",
+        "estado": "cocido",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Papa blanca sancochada",
+        "qty": 100,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Queso fresco",
+        "qty": 45,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Leche evaporada",
+        "qty": 50,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Culantro, arvejas, pimiento y zanahoria",
+        "qty": 110,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Aceite de oliva",
+        "qty": 8,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Sella el pollo, retira y sofríe ajo, cebolla, ají amarillo y culantro licuado en el aceite.",
+      "Incorpora arroz integral crudo o cocido con caldo, arvejas y zanahoria hasta integrar.",
+      "Licúa queso fresco, leche, ají amarillo sin venas y pizca de aceite para la huancaína; sirve con la papa."
+    ],
+    "reemplazos": [
+      "¿Prefieres arroz blanco? Reemplaza en misma porción para digestión más rápida.",
+      "Usa galleta integral o 1/2 pan en la huancaína si deseas textura más espesa."
+    ],
+    "alergenos": [
+      "Lácteos"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "ALM-V2",
+    "nombre": "Tallarines rojos con carne molida magra, papa amarilla y parmesano",
+    "categoria": "Almuerzos",
+    "objetivo": "Volumen",
+    "kcal": 815,
+    "proteina": 48,
+    "carbos": 95,
+    "grasas": 24,
+    "fibra": 9,
+    "tiempo": 25,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Peruano clásico",
+      "Sin proteína en polvo",
+      "Apto para táper",
+      "Alto en fibra",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Fideos tallarines",
+        "qty": 100,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Carne molida magra de res (90/10)",
+        "qty": 160,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Papa amarilla",
+        "qty": 110,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Tomate, cebolla, zanahoria y hongos/laurel",
+        "qty": 160,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Queso parmesano rallado",
+        "qty": 15,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Aceite de oliva",
+        "qty": 8,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Sofríe cebolla, ajo, zanahoria rallada y tomate licuado con laurel en el aceite.",
+      "Agrega la carne molida magra y cocina 12–15 min hasta espesar la salsa.",
+      "Sirve sobre fideos cocidos al dente con papa amarilla sancochada y parmesano."
+    ],
+    "reemplazos": [
+      "¿Sin res? Usa carne molida de pechuga de pavita o pollo.",
+      "¿Más calorías? Añade 1 huevo sancochado o 10 ml extra de aceite."
+    ],
+    "alergenos": [
+      "Gluten",
+      "Lácteos"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "ALM-V3",
+    "nombre": "Causa rellena proteica de atún y pollo con huevo y palta extra",
+    "categoria": "Almuerzos",
+    "objetivo": "Volumen",
+    "kcal": 795,
+    "proteina": 50,
+    "carbos": 74,
+    "grasas": 31,
+    "fibra": 9,
+    "tiempo": 22,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Peruano clásico",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Apto para táper",
+      "Alto en fibra",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Papa amarilla",
+        "qty": 360,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Atún en agua escurrido",
+        "qty": 90,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Pechuga de pollo cocida",
+        "qty": 90,
+        "unit": "g",
+        "estado": "cocido",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Huevo entero",
+        "qty": 1,
+        "unit": "und",
+        "estado": "cocido",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Palta fuerte",
+        "qty": 110,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Aceite de oliva",
+        "qty": 10,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Ají amarillo molido y limón",
+        "qty": 30,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      }
+    ],
+    "pasos": [
+      "Sancocha la papa amarilla, prénsala tibia y amasa con pasta de ají amarillo, limón, sal y aceite.",
+      "Mezcla atún y pollo deshilachado con 1/3 de la palta aplastada (reemplaza mayonesa pesada).",
+      "Arma capas: papa, relleno, palta en láminas, más papa y decora con huevo duro."
+    ],
+    "reemplazos": [
+      "¿Sin atún? Usa 180 g totales de pollo cocido.",
+      "Excelente opción fría para llevar al trabajo o estudio."
+    ],
+    "alergenos": [
+      "Pescado",
+      "Huevo"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "ALM-V4",
+    "nombre": "Pollo al maní con arroz, papa sancochada y ensalada de palta",
+    "categoria": "Almuerzos",
+    "objetivo": "Volumen",
+    "kcal": 855,
+    "proteina": 51,
+    "carbos": 88,
+    "grasas": 32,
+    "fibra": 8.5,
+    "tiempo": 25,
+    "costo": "S//",
+    "tags": [
+      "Peruano clásico",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Alto en fibra",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Pechuga de pollo",
+        "qty": 180,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Arroz blanco cocido",
+        "qty": 240,
+        "unit": "g",
+        "estado": "cocido",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Papa blanca",
+        "qty": 100,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Maní tostado molido (o crema)",
+        "qty": 30,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Palta fuerte",
+        "qty": 60,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Ají panca/amarillo, cebolla y ajo",
+        "qty": 70,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      }
+    ],
+    "pasos": [
+      "Sofríe cebolla, ajo y ají panca; agrega el pollo en trozos y sella bien.",
+      "Disuelve el maní en 150 ml de caldo o agua y añade a la olla; cocina 12 min hasta espesar.",
+      "Sirve con arroz, papa sancochada y ensalada fresca de palta y tomate."
+    ],
+    "reemplazos": [
+      "¿Alergia al maní? Usa 30 g de crema de ajonjolí (tahini) o pecanas licuadas.",
+      "¿Más económico? Usa muslos deshuesados en lugar de pechuga."
+    ],
+    "alergenos": [
+      "Maní"
+    ],
+    "aliadoKey": "mantequilla_mani",
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "ALM-V5",
+    "nombre": "Carapulcra casera de cerdo magro con sopa seca integral",
+    "categoria": "Almuerzos",
+    "objetivo": "Volumen",
+    "kcal": 860,
+    "proteina": 48,
+    "carbos": 102,
+    "grasas": 26,
+    "fibra": 11,
+    "tiempo": 35,
+    "costo": "S//",
+    "tags": [
+      "Peruano clásico",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Alto en fibra",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Lomo de cerdo magro",
+        "qty": 160,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Papa seca remojada (peso en seco)",
+        "qty": 60,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Fideos spaghetti integrales",
+        "qty": 70,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Maní tostado molido",
+        "qty": 20,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Ají panca, cebolla, albahaca y ajo",
+        "qty": 80,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Aceite vegetal",
+        "qty": 10,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Remoja la papa seca 2 h y tuéstala ligeramente; cocina en aderezo de cebolla, ají panca, cerdo sellado y caldo 20 min; agrega maní al final.",
+      "Para la sopa seca: saltea cebolla, ajo, achiote/ají y albahaca licuada; cocina los fideos integrales con caldo.",
+      "Sirve el clásico dúo chinchano en porción balanceada."
+    ],
+    "reemplazos": [
+      "¿Sin cerdo? Usa 160 g de pollo en trozos.",
+      "Guarda el guiso aparte de los fideos si preparas para varios días."
+    ],
+    "alergenos": [
+      "Gluten",
+      "Maní"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "ALM-V6",
+    "nombre": "Quinotto cremoso al pesto con pechuga crocante y aceitunas",
+    "categoria": "Almuerzos",
+    "objetivo": "Volumen",
+    "kcal": 835,
+    "proteina": 53,
+    "carbos": 82,
+    "grasas": 31,
+    "fibra": 9.5,
+    "tiempo": 22,
+    "costo": "S//",
+    "tags": [
+      "Sin proteína en polvo",
+      "Apto para táper",
+      "Alto en fibra",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Quinua cocida",
+        "qty": 300,
+        "unit": "g",
+        "estado": "cocido",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Pechuga de pollo",
+        "qty": 180,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Albahaca, espinaca y ajo",
+        "qty": 60,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Queso parmesano",
+        "qty": 25,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Aceite de oliva",
+        "qty": 15,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Aceitunas negras",
+        "qty": 25,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Leche sin lactosa",
+        "qty": 40,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      }
+    ],
+    "pasos": [
+      "Licúa albahaca, espinaca, parmesano, aceite de oliva y leche hasta crear un pesto cremoso.",
+      "Integra el pesto con la quinua cocida caliente a fuego bajo 2 min.",
+      "Dora la pechuga sazonada en sartén o airfryer y sirve encima con aceitunas laminadas."
+    ],
+    "reemplazos": [
+      "¿Sin quinua? Usa 280 g de arroz arborio o arroz blanco cocido.",
+      "¿Más calorías? Añade 15 g de nueces picadas al pesto."
+    ],
+    "alergenos": [
+      "Lácteos"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "CEN-D1",
+    "nombre": "Crema de zapallo loche con pollo deshilachado y semillas",
+    "categoria": "Cenas",
+    "objetivo": "Definición",
+    "kcal": 325,
+    "proteina": 36,
+    "carbos": 25,
+    "grasas": 8.5,
+    "fibra": 5.5,
+    "tiempo": 20,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Peruano clásico",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Alto en fibra",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Zapallo macre o loche",
+        "qty": 280,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Pechuga de pollo cocida",
+        "qty": 110,
+        "unit": "g",
+        "estado": "cocido",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Papa amarilla pequeña",
+        "qty": 70,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Semillas de zapallo o girasol",
+        "qty": 12,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Cebolla y ajo",
+        "qty": 40,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      }
+    ],
+    "pasos": [
+      "Sancocha el zapallo con la papa, cebolla y ajo en agua justa hasta ablandar (15 min).",
+      "Licúa hasta lograr una crema sedosa; rectifica sal y pimienta.",
+      "Sirve caliente con pollo deshilachado y semillas tostadas encima."
+    ],
+    "reemplazos": [
+      "¿Sin pollo? Cambia por 120 g de queso fresco descremado en cubos.",
+      "Cena súper ligera y fácil de digerir antes de dormir."
+    ],
+    "alergenos": [
+      "Ninguno"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "CEN-D2",
+    "nombre": "Sopa ligera de pollo con verduras, kion y clara escalfada",
+    "categoria": "Cenas",
+    "objetivo": "Definición",
+    "kcal": 290,
+    "proteina": 38,
+    "carbos": 22,
+    "grasas": 5,
+    "fibra": 4,
+    "tiempo": 20,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Peruano clásico",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Pechuga de pollo",
+        "qty": 130,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Claras de huevo",
+        "qty": 120,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Papa blanca",
+        "qty": 90,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Zanahoria, apio y poro",
+        "qty": 120,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Kion fresco y cebolla china",
+        "qty": 15,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      }
+    ],
+    "pasos": [
+      "Hierve el pollo con apio, poro, zanahoria y kion 15 min; deshilacha la pechuga.",
+      "Añade la papa en cubos pequeños hasta cocer.",
+      "Vierte las claras en hilo fino moviendo suavemente; termina con cebolla china."
+    ],
+    "reemplazos": [
+      "¿Sin claras? Usa 1 huevo entero y 25 g extra de pollo.",
+      "Ideal para noches frías o después de entrenar tarde."
+    ],
+    "alergenos": [
+      "Huevo"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "CEN-D3",
+    "nombre": "Ensalada tibia de atún al agua, brócoli, vainitas y palta medida",
+    "categoria": "Cenas",
+    "objetivo": "Definición",
+    "kcal": 335,
+    "proteina": 34,
+    "carbos": 15,
+    "grasas": 14.5,
+    "fibra": 7,
+    "tiempo": 10,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Rápido (<10 min)",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Apto para táper",
+      "Alto en fibra",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Atún en agua escurrido",
+        "qty": 140,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Brócoli",
+        "qty": 150,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Vainitas frescas",
+        "qty": 100,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Palta fuerte",
+        "qty": 60,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Limón y sal de maras",
+        "qty": 15,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      }
+    ],
+    "pasos": [
+      "Cocina al vapor el brócoli y las vainitas 5 min (que queden crujientes).",
+      "Mezcla tibios en un bowl con el atún escurrido.",
+      "Agrega la palta en cubos, limón, sal y pimienta negra."
+    ],
+    "reemplazos": [
+      "¿Sin atún? Usa 130 g de pechuga de pollo o bonito cocido.",
+      "¿Más carbos post-entreno? Suma 100 g de papa sancochada."
+    ],
+    "alergenos": [
+      "Pescado"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "CEN-D4",
+    "nombre": "Filete de tilapia al vapor con espárragos y puré de coliflor",
+    "categoria": "Cenas",
+    "objetivo": "Definición",
+    "kcal": 275,
+    "proteina": 38,
+    "carbos": 12,
+    "grasas": 7.5,
+    "fibra": 5,
+    "tiempo": 16,
+    "costo": "S//",
+    "tags": [
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Alto en fibra",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Filete de tilapia o merluza",
+        "qty": 190,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Coliflor",
+        "qty": 200,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Espárragos frescos",
+        "qty": 100,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Aceite de oliva",
+        "qty": 5,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Ajo en polvo y limón",
+        "qty": 10,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      }
+    ],
+    "pasos": [
+      "Hierve o cuece al vapor la coliflor 10 min; licúa o prensa con sal, ajo y la mitad del aceite.",
+      "Cocina la tilapia al vapor o en papillote con limón y hierbas 7 min.",
+      "Saltea los espárragos 3 min en sartén y emplata todo junto."
+    ],
+    "reemplazos": [
+      "¿Sin espárragos? Usa brócoli o vainitas.",
+      "¿Sin tilapia? Usa pechuga de pollo a la plancha."
+    ],
+    "alergenos": [
+      "Pescado"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "CEN-D5",
+    "nombre": "Rollitos de jamón de pavita rellenos de requesón y pepino",
+    "categoria": "Cenas",
+    "objetivo": "Definición",
+    "kcal": 270,
+    "proteina": 32,
+    "carbos": 10,
+    "grasas": 10.5,
+    "fibra": 2.5,
+    "tiempo": 6,
+    "costo": "S//",
+    "tags": [
+      "Rápido (<10 min)",
+      "Sin proteína en polvo",
+      "Apto para táper",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Jamón de pechuga de pavita",
+        "qty": 120,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Requesón o queso fresco descremado",
+        "qty": 90,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Pepino en bastones",
+        "qty": 120,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Tomate cherry",
+        "qty": 80,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Aceite de oliva",
+        "qty": 4,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Sazona el requesón con orégano, pimienta y un toque de limón.",
+      "Coloca 1 cda y bastones de pepino sobre cada lámina de pavita; enrolla.",
+      "Acompaña con tomates cherry aliñados con el aceite de oliva."
+    ],
+    "reemplazos": [
+      "¿Sin pavita? Usa pechuga de pollo fría laminada.",
+      "Revisa que el jamón tenga bajo contenido de sodio."
+    ],
+    "alergenos": [
+      "Lácteos"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "CEN-D6",
+    "nombre": "Revuelto de sangrecita de pollo con cebolla china y papa pequeña",
+    "categoria": "Cenas",
+    "objetivo": "Definición",
+    "kcal": 325,
+    "proteina": 32,
+    "carbos": 29,
+    "grasas": 8.5,
+    "fibra": 4,
+    "tiempo": 15,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Peruano clásico",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Sangrecita de pollo cocida",
+        "qty": 150,
+        "unit": "g",
+        "estado": "cocido",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Papa blanca o amarilla",
+        "qty": 130,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Cebolla china y hierbabuena",
+        "qty": 40,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Ajo y ají amarillo molido",
+        "qty": 15,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Aceite vegetal",
+        "qty": 5,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Sofríe ajo y ají amarillo en el aceite; agrega la sangrecita desmenuzada y cocina 5 min.",
+      "Añade cebolla china y hierbabuena picada al final.",
+      "Acompaña con la papa sancochada en cubos y ensalada simple."
+    ],
+    "reemplazos": [
+      "Alternativa riquísima en hierro hemo y muy accesible.",
+      "¿No te agrada sola? Mézclala mitad con 2 claras revueltas."
+    ],
+    "alergenos": [
+      "Ninguno"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "CEN-M1",
+    "nombre": "Wrap integral de pollo a la parrilla, palta y salsa de yogur",
+    "categoria": "Cenas",
+    "objetivo": "Mantenimiento",
+    "kcal": 505,
+    "proteina": 41,
+    "carbos": 41,
+    "grasas": 18.5,
+    "fibra": 7,
+    "tiempo": 15,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Sin proteína en polvo",
+      "Apto para táper",
+      "Alto en fibra",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Tortilla integral grande",
+        "qty": 1,
+        "unit": "und",
+        "estado": "listo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Pechuga de pollo",
+        "qty": 140,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Palta fuerte",
+        "qty": 60,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Yogur griego natural",
+        "qty": 50,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Lechuga y tomate",
+        "qty": 90,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      }
+    ],
+    "pasos": [
+      "Cocina el pollo en tiras con páprika, ajo y sal a la plancha.",
+      "Mezcla el yogur con limón, sal y culantro para armar la salsa.",
+      "Arma el wrap con lechuga, tomate, palta, pollo y salsa; sella en sartén 1 min."
+    ],
+    "reemplazos": [
+      "¿Sin tortilla? Usa 2 rebanadas de pan integral.",
+      "¿Sin lactosa? Reemplaza la salsa de yogur por hummus o mostaza y limón."
+    ],
+    "alergenos": [
+      "Gluten",
+      "Lácteos"
+    ],
+    "aliadoKey": "yogur_griego",
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "CEN-M2",
+    "nombre": "Hamburguesa casera de pavita en pan integral y ensalada",
+    "categoria": "Cenas",
+    "objetivo": "Mantenimiento",
+    "kcal": 490,
+    "proteina": 42,
+    "carbos": 42,
+    "grasas": 16,
+    "fibra": 6.5,
+    "tiempo": 18,
+    "costo": "S//",
+    "tags": [
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Carne molida de pechuga de pavita",
+        "qty": 160,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Pan integral de hamburguesa",
+        "qty": 1,
+        "unit": "und",
+        "estado": "listo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Lechuga, tomate y cebolla",
+        "qty": 110,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Palta fuerte",
+        "qty": 40,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Mostaza y orégano",
+        "qty": 10,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Mezcla la pavita molida con ajo, orégano, sal y pimienta; forma una hamburguesa.",
+      "Cocina en sartén antiadherente o airfryer 4 min por lado.",
+      "Sirve en el pan ligeramente tostado con palta, mostaza y vegetales."
+    ],
+    "reemplazos": [
+      "¿Sin pavita? Usa carne molida magra de res (90/10) o pollo.",
+      "¿Más calorías? Suma 1 lámina de queso edam."
+    ],
+    "alergenos": [
+      "Gluten"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "CEN-M3",
+    "nombre": "Filete de jurel al horno con camote asado y espárragos",
+    "categoria": "Cenas",
+    "objetivo": "Mantenimiento",
+    "kcal": 495,
+    "proteina": 42,
+    "carbos": 41,
+    "grasas": 17,
+    "fibra": 6.5,
+    "tiempo": 22,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Peruano clásico",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Alto en fibra",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Filete de jurel",
+        "qty": 180,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Camote amarillo",
+        "qty": 190,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Espárragos frescos",
+        "qty": 100,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Aceite de oliva",
+        "qty": 6,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Limón, ajo y hierbas",
+        "qty": 15,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      }
+    ],
+    "pasos": [
+      "Hornea el camote en cubos con la mitad del aceite 18 min a 200°C.",
+      "Coloca el jurel sazonado y los espárragos en la bandeja y hornea 10 min más.",
+      "Exprime limón encima antes de servir."
+    ],
+    "reemplazos": [
+      "¿Sin jurel? Usa bonito o caballa fresca.",
+      "¿Sin horno? Hazlo en sartén tapada y camote sancochado."
+    ],
+    "alergenos": [
+      "Pescado"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "CEN-M4",
+    "nombre": "Palta rellena clásica de atún con huevo duro y apio",
+    "categoria": "Cenas",
+    "objetivo": "Mantenimiento",
+    "kcal": 495,
+    "proteina": 34,
+    "carbos": 24,
+    "grasas": 29,
+    "fibra": 9.5,
+    "tiempo": 10,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Rápido (<10 min)",
+      "Peruano clásico",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Alto en fibra",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Palta fuerte (mediana)",
+        "qty": 160,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Atún en agua escurrido",
+        "qty": 120,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Huevo entero",
+        "qty": 1,
+        "unit": "und",
+        "estado": "cocido",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Apio y cebolla picados",
+        "qty": 50,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Choclo desgranado",
+        "qty": 50,
+        "unit": "g",
+        "estado": "cocido",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Limón y sal",
+        "qty": 15,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      }
+    ],
+    "pasos": [
+      "Corta la palta por la mitad, retira la pepa y agranda ligeramente el hueco.",
+      "Mezcla el atún escurrido, apio, cebolla, choclo, limón y sal.",
+      "Rellena ambas mitades y corona con rodajas de huevo duro."
+    ],
+    "reemplazos": [
+      "¿Sin atún? Usa 110 g de pechuga de pollo deshilachada.",
+      "Usa un chorrito de yogur griego natural si quieres textura tipo mayonesa."
+    ],
+    "alergenos": [
+      "Pescado",
+      "Huevo"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "CEN-M5",
+    "nombre": "Tortilla española fit de papa sancochada, cebolla y huevo",
+    "categoria": "Cenas",
+    "objetivo": "Mantenimiento",
+    "kcal": 490,
+    "proteina": 29,
+    "carbos": 44,
+    "grasas": 21,
+    "fibra": 5,
+    "tiempo": 20,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Papa blanca",
+        "qty": 230,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Huevo entero",
+        "qty": 3,
+        "unit": "und",
+        "estado": "crudo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Claras de huevo",
+        "qty": 100,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Cebolla blanca",
+        "qty": 80,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Aceite de oliva",
+        "qty": 6,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Sancocha la papa en láminas finas 10 min; escurre bien. Pocha la cebolla en el aceite.",
+      "Mezcla papa y cebolla tibias con los huevos y claras batidos con sal.",
+      "Cuaja en sartén antiadherente tapada 4 min, voltea con plato y dora 3 min más."
+    ],
+    "reemplazos": [
+      "¿Más proteína? Añade 40 g de pavita picada en la mezcla.",
+      "Rinde bien fría para llevar al día siguiente."
+    ],
+    "alergenos": [
+      "Huevo"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "CEN-M6",
+    "nombre": "Sopa criolla ligera con carne magra y huevo escalfado",
+    "categoria": "Cenas",
+    "objetivo": "Mantenimiento",
+    "kcal": 500,
+    "proteina": 39,
+    "carbos": 47,
+    "grasas": 16,
+    "fibra": 4.5,
+    "tiempo": 25,
+    "costo": "S//",
+    "tags": [
+      "Peruano clásico",
+      "Sin proteína en polvo",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Carne magra de res en cubos",
+        "qty": 120,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Fideos cabello de ángel",
+        "qty": 45,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Huevo entero",
+        "qty": 1,
+        "unit": "und",
+        "estado": "crudo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Leche evaporada light",
+        "qty": 60,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Pan integral tostado en cubos",
+        "qty": 20,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Ají panca, tomate, cebolla y ajo",
+        "qty": 80,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Aceite vegetal",
+        "qty": 5,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Haz el aderezo con cebolla, ajo, ají panca y tomate licuado en el aceite; sella la carne.",
+      "Vierte agua/caldo, cocina 12 min y agrega los fideos cabello de ángel (3 min).",
+      "Apaga e incorpora leche light y el huevo para que escalfe; sirve con crutones integrales."
+    ],
+    "reemplazos": [
+      "¿Sin lactosa? Usa leche light sin lactosa.",
+      "¿Más económico? Usa pechuga de pollo en trozos."
+    ],
+    "alergenos": [
+      "Gluten",
+      "Huevo",
+      "Lácteos"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "CEN-V1",
+    "nombre": "Wrap doble de lomo magro, frejoles negros, palta y queso fresco",
+    "categoria": "Cenas",
+    "objetivo": "Volumen",
+    "kcal": 815,
+    "proteina": 52,
+    "carbos": 78,
+    "grasas": 32,
+    "fibra": 14,
+    "tiempo": 18,
+    "costo": "S//",
+    "tags": [
+      "Sin proteína en polvo",
+      "Alto en fibra",
+      "Apto para táper",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Tortillas integrales grandes",
+        "qty": 2,
+        "unit": "und",
+        "estado": "listo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Lomo o bistec magro de res",
+        "qty": 150,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Frejoles negros cocidos",
+        "qty": 100,
+        "unit": "g",
+        "estado": "cocido",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Palta fuerte",
+        "qty": 80,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Queso fresco",
+        "qty": 50,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Tomate, cebolla y limón",
+        "qty": 80,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      }
+    ],
+    "pasos": [
+      "Saltea el lomo en tiras con comino, ajo, páprika y sal.",
+      "Reparte entre las dos tortillas los frejoles, el lomo, palta, queso y pico de gallo.",
+      "Enrolla firme y dora en sartén seca 1 min por lado."
+    ],
+    "reemplazos": [
+      "¿Sin res? Usa 150 g de pollo sazonado.",
+      "¿Sin gluten? Usa tortillas de maíz."
+    ],
+    "alergenos": [
+      "Gluten",
+      "Lácteos"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "CEN-V2",
+    "nombre": "Quesadillas integrales de pollo, mozzarella y guacamole",
+    "categoria": "Cenas",
+    "objetivo": "Volumen",
+    "kcal": 795,
+    "proteina": 54,
+    "carbos": 62,
+    "grasas": 36,
+    "fibra": 9,
+    "tiempo": 15,
+    "costo": "S//",
+    "tags": [
+      "Rápido (<10 min)",
+      "Sin proteína en polvo",
+      "Alto en fibra",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Tortillas integrales medianas",
+        "qty": 2,
+        "unit": "und",
+        "estado": "listo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Pechuga de pollo cocida",
+        "qty": 140,
+        "unit": "g",
+        "estado": "cocido",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Queso mozzarella",
+        "qty": 65,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Palta fuerte",
+        "qty": 90,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Tomate, cebolla y limón",
+        "qty": 60,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      }
+    ],
+    "pasos": [
+      "Rellena las tortillas con el pollo deshilachado y la mozzarella rallada.",
+      "Dora en sartén antiadherente a fuego medio-bajo 2 min por lado hasta derretir.",
+      "Machaca la palta con tomate, cebolla, limón y sal para servir al lado."
+    ],
+    "reemplazos": [
+      "¿Sin lactosa? Usa queso sin lactosa o reemplaza por 1 huevo + palta extra.",
+      "Puedes doblarla y llevarla en papel aluminio."
+    ],
+    "alergenos": [
+      "Gluten",
+      "Lácteos"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "CEN-V3",
+    "nombre": "Bowl de camote asado, trucha o salmón, edamame y ajonjolí",
+    "categoria": "Cenas",
+    "objetivo": "Volumen",
+    "kcal": 785,
+    "proteina": 48,
+    "carbos": 69,
+    "grasas": 34,
+    "fibra": 10,
+    "tiempo": 22,
+    "costo": "S///",
+    "tags": [
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Alto en fibra",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Filete de trucha o salmón",
+        "qty": 180,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Camote amarillo",
+        "qty": 270,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Edamames pelados cocidos",
+        "qty": 80,
+        "unit": "g",
+        "estado": "cocido",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Palta fuerte",
+        "qty": 50,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Semillas de ajonjolí",
+        "qty": 10,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Sillao bajo en sodio",
+        "qty": 10,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Hornea el camote en cubos 20 min a 200°C.",
+      "Cocina la trucha/salmón a la plancha 3–4 min por lado con sal y pimienta.",
+      "Arma el bowl con camote, pescado, edamame tibio, palta, ajonjolí y gotas de sillao."
+    ],
+    "reemplazos": [
+      "¿Más económico? Reemplaza trucha por 190 g de bonito fresco.",
+      "¿Sin edamame? Usa 100 g de arvejas verdes o tarwi."
+    ],
+    "alergenos": [
+      "Pescado",
+      "Soya"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "CEN-V4",
+    "nombre": "Pasta penne con atún en aceite de oliva, cherry y aceitunas",
+    "categoria": "Cenas",
+    "objetivo": "Volumen",
+    "kcal": 795,
+    "proteina": 44,
+    "carbos": 88,
+    "grasas": 29,
+    "fibra": 6.5,
+    "tiempo": 16,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Apto para táper",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Pasta penne",
+        "qty": 110,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Atún en aceite de oliva (parcialmente escurrido)",
+        "qty": 140,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Tomate cherry",
+        "qty": 110,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Aceitunas negras",
+        "qty": 35,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Aceite de oliva",
+        "qty": 8,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Ajo y orégano",
+        "qty": 10,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      }
+    ],
+    "pasos": [
+      "Cocina la pasta al dente; reserva 3 cdas del agua de cocción.",
+      "Saltea ajo y tomates cherry en el aceite 4 min hasta reventar ligeramente.",
+      "Mezcla la pasta, atún, aceitunas, orégano y el agua reservada."
+    ],
+    "reemplazos": [
+      "¿Prefieres menos sodio? Enjuaga suavemente las aceitunas.",
+      "¿Sin atún? Usa 150 g de pollo en cubos o 1 lata de caballa."
+    ],
+    "alergenos": [
+      "Gluten",
+      "Pescado"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "CEN-V5",
+    "nombre": "Papa rellena al horno de carne magra con huevo duro y criolla",
+    "categoria": "Cenas",
+    "objetivo": "Volumen",
+    "kcal": 745,
+    "proteina": 49,
+    "carbos": 79,
+    "grasas": 25,
+    "fibra": 8.5,
+    "tiempo": 35,
+    "costo": "S//",
+    "tags": [
+      "Peruano clásico",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Alto en fibra",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Papa blanca o amarilla",
+        "qty": 360,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Carne molida magra de res",
+        "qty": 150,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Huevo entero",
+        "qty": 2,
+        "unit": "und",
+        "estado": "cocido",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Pasas y aceitunas",
+        "qty": 25,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Aceite de oliva",
+        "qty": 10,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Cebolla, ají panca y sarsa criolla",
+        "qty": 90,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      }
+    ],
+    "pasos": [
+      "Sancocha y prensa las papas; forma una masa suave con sal y pimienta (puedes añadir 1 clara para ligar).",
+      "Sofríe cebolla, ajo, ají panca y carne molida; añade pasas, aceitunas y 1 huevo picado.",
+      "Rellena las porciones de papa, pincela con el aceite y hornea o lleva a airfryer 16 min a 200°C; sirve con sarsa criolla y huevo extra."
+    ],
+    "reemplazos": [
+      "¡Ahorra muchísimo aceite frente a la versión frita tradicional!",
+      "¿Sin res? Usa carne molida de pollo."
+    ],
+    "alergenos": [
+      "Huevo"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "CEN-V6",
+    "nombre": "Sándwich triple caliente de pollo, huevo a la plancha y palta",
+    "categoria": "Cenas",
+    "objetivo": "Volumen",
+    "kcal": 755,
+    "proteina": 47,
+    "carbos": 70,
+    "grasas": 31,
+    "fibra": 9,
+    "tiempo": 12,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Peruano clásico",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Alto en fibra",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Pan de molde integral (rebanadas)",
+        "qty": 3,
+        "unit": "und",
+        "estado": "listo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Pechuga de pollo cocida",
+        "qty": 120,
+        "unit": "g",
+        "estado": "cocido",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Huevo entero",
+        "qty": 2,
+        "unit": "und",
+        "estado": "crudo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Palta fuerte",
+        "qty": 90,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Tomate y lechuga",
+        "qty": 70,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      }
+    ],
+    "pasos": [
+      "Tuesta ligeramente las 3 rebanadas de pan integral.",
+      "Fríe los 2 huevos a la plancha con gotitas de aceite en spray o sartén antiadherente.",
+      "Arma el triple: capa 1 pollo y tomate; capa 2 palta aplastada, lechuga y huevo."
+    ],
+    "reemplazos": [
+      "¿Más calorías? Añade 30 g de queso edam en la capa del pollo.",
+      "Cena rapidísima cuando llegas tarde a casa."
+    ],
+    "alergenos": [
+      "Gluten",
+      "Huevo"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "MER-D1",
+    "nombre": "Bastones de pepino y zanahoria con dip de yogur y limón",
+    "categoria": "Meriendas",
+    "objetivo": "Definición",
+    "kcal": 140,
+    "proteina": 14,
+    "carbos": 15,
+    "grasas": 2.5,
+    "fibra": 4,
+    "tiempo": 5,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Rápido (<10 min)",
+      "Sin proteína en polvo",
+      "Apto para táper",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Pepino fresco",
+        "qty": 120,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Zanahoria",
+        "qty": 80,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Yogur griego 0%",
+        "qty": 120,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Limón, sal y orégano",
+        "qty": 10,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      }
+    ],
+    "pasos": [
+      "Corta pepino y zanahoria en bastones finos.",
+      "Mezcla el yogur griego con limón, sal y orégano (o eneldo).",
+      "Sumerge los bastones y consume fresco."
+    ],
+    "reemplazos": [
+      "¿Sin yogur griego? Usa 80 g de queso fresco batido con limón.",
+      "Añade páprika ahumada para variar el sabor."
+    ],
+    "alergenos": [
+      "Lácteos"
+    ],
+    "aliadoKey": "yogur_griego",
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "MER-D2",
+    "nombre": "Huevos duros con sal de maras y pimienta (2 und.)",
+    "categoria": "Meriendas",
+    "objetivo": "Definición",
+    "kcal": 155,
+    "proteina": 13,
+    "carbos": 1.5,
+    "grasas": 10.5,
+    "fibra": 0,
+    "tiempo": 10,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Rápido (<10 min)",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Apto para táper",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Huevo entero",
+        "qty": 2,
+        "unit": "und",
+        "estado": "cocido",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Sal de maras y pimienta",
+        "qty": 2,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Hierve los huevos en agua 9–10 min desde ebullición.",
+      "Enfría en agua fría para pelar fácil.",
+      "Sirve con pizca de sal de maras y pimienta."
+    ],
+    "reemplazos": [
+      "¿Quieres menos grasa? Usa 1 huevo entero + 2 claras sancochadas.",
+      "Ideal para tener listos en la refri toda la semana."
+    ],
+    "alergenos": [
+      "Huevo"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "MER-D3",
+    "nombre": "Queso fresco descremado con tomate cherry y orégano",
+    "categoria": "Meriendas",
+    "objetivo": "Definición",
+    "kcal": 165,
+    "proteina": 18,
+    "carbos": 8,
+    "grasas": 6.5,
+    "fibra": 1.5,
+    "tiempo": 4,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Rápido (<10 min)",
+      "Sin proteína en polvo",
+      "Apto para táper",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Queso fresco descremado",
+        "qty": 100,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Tomate cherry",
+        "qty": 100,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Aceite de oliva",
+        "qty": 4,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Orégano seco",
+        "qty": 1,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Corta el queso fresco en cubos y parte los tomates cherry por la mitad.",
+      "Mezcla en un plato o táper con gotas de aceite de oliva.",
+      "Espolvorea orégano seco y pimienta."
+    ],
+    "reemplazos": [
+      "¿Sin tomate cherry? Usa tomate común en gajos.",
+      "¿Más económico? Usa queso fresco normal (80 g)."
+    ],
+    "alergenos": [
+      "Lácteos"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "MER-D4",
+    "nombre": "Edamames cocidos al vapor con toque de sal",
+    "categoria": "Meriendas",
+    "objetivo": "Definición",
+    "kcal": 195,
+    "proteina": 18,
+    "carbos": 14,
+    "grasas": 8,
+    "fibra": 7.5,
+    "tiempo": 6,
+    "costo": "S//",
+    "tags": [
+      "Rápido (<10 min)",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Apto para táper",
+      "Alto en fibra",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Edamame en vaina o pelado",
+        "qty": 150,
+        "unit": "g",
+        "estado": "cocido",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Sal de maras",
+        "qty": 2,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Cuece al vapor o hierve los edamames 5 min (si son congelados).",
+      "Escurre bien y espolvorea sal de maras.",
+      "Tip: si vienen en vaina, se comen más lento y sacian más."
+    ],
+    "reemplazos": [
+      "¿Sin edamame? Cambia por 120 g de tarwi (chocho) sazonado.",
+      "Excelente proteína vegetal completa."
+    ],
+    "alergenos": [
+      "Soya"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "MER-D5",
+    "nombre": "Rollitos de pechuga de pavo con lechuga y mostaza",
+    "categoria": "Meriendas",
+    "objetivo": "Definición",
+    "kcal": 135,
+    "proteina": 21,
+    "carbos": 5,
+    "grasas": 3,
+    "fibra": 1.5,
+    "tiempo": 4,
+    "costo": "S//",
+    "tags": [
+      "Rápido (<10 min)",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Apto para táper",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Pechuga de pavo/pavita en láminas",
+        "qty": 100,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Lechuga romana o americana",
+        "qty": 60,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Mostaza clásica",
+        "qty": 10,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Extiende cada lámina de pavita y unta un toque fino de mostaza.",
+      "Coloca una hoja de lechuga fresca encima.",
+      "Enrolla firme y guarda en táper frío."
+    ],
+    "reemplazos": [
+      "¿Sin pavo? Usa pechuga de pollo deshilachada con limón.",
+      "Añade bastones de pimiento para más volumen."
+    ],
+    "alergenos": [
+      "Ninguno"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "MER-D6",
+    "nombre": "Garbanzos crujientes al horno con páprika",
+    "categoria": "Meriendas",
+    "objetivo": "Definición",
+    "kcal": 195,
+    "proteina": 10,
+    "carbos": 29,
+    "grasas": 4.5,
+    "fibra": 8,
+    "tiempo": 25,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Apto para táper",
+      "Alto en fibra",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Garbanzos cocidos bien escurridos",
+        "qty": 120,
+        "unit": "g",
+        "estado": "cocido",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Aceite de oliva",
+        "qty": 4,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Páprika, ajo en polvo y sal",
+        "qty": 4,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Seca muy bien los garbanzos cocidos con papel toalla.",
+      "Mezcla con aceite, páprika, ajo en polvo y sal.",
+      "Hornea o usa airfryer a 190°C por 16–20 min sacudiendo a mitad."
+    ],
+    "reemplazos": [
+      "¿Sin garbanzos? Sirve 120 g de habas sancochadas con sal.",
+      "Duran crujientes 2–3 días en frasco seco."
+    ],
+    "alergenos": [
+      "Ninguno"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "MER-M1",
+    "nombre": "Tostada integral con queso fresco y rodajas de plátano",
+    "categoria": "Meriendas",
+    "objetivo": "Mantenimiento",
+    "kcal": 295,
+    "proteina": 15,
+    "carbos": 42,
+    "grasas": 7.5,
+    "fibra": 5,
+    "tiempo": 5,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Rápido (<10 min)",
+      "Sin proteína en polvo",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Pan integral (rebanadas)",
+        "qty": 1,
+        "unit": "und",
+        "estado": "listo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Queso fresco pasteurizado",
+        "qty": 60,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Plátano de seda",
+        "qty": 90,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Canela en polvo",
+        "qty": 2,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Tuesta la rebanada de pan integral.",
+      "Coloca láminas de queso fresco y rodajas de plátano encima.",
+      "Espolvorea canela al gusto."
+    ],
+    "reemplazos": [
+      "¿Sin plátano? Usa 80 g de fresas o mango.",
+      "¿Más dulce? Añade 1 cdta de miel (suma ~20 kcal)."
+    ],
+    "alergenos": [
+      "Gluten",
+      "Lácteos"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "MER-M2",
+    "nombre": "Yogur griego natural con arándanos y almendras picadas",
+    "categoria": "Meriendas",
+    "objetivo": "Mantenimiento",
+    "kcal": 280,
+    "proteina": 20,
+    "carbos": 21,
+    "grasas": 13,
+    "fibra": 4.5,
+    "tiempo": 4,
+    "costo": "S//",
+    "tags": [
+      "Rápido (<10 min)",
+      "Sin proteína en polvo",
+      "Apto para táper",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Yogur griego natural",
+        "qty": 180,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Arándanos frescos",
+        "qty": 80,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Almendras",
+        "qty": 15,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Sirve el yogur en bowl o frasco.",
+      "Agrega arándanos lavados y almendras picadas.",
+      "Mezcla suave antes de comer."
+    ],
+    "reemplazos": [
+      "¿Sin almendras? Usa 15 g de maní o pecanas.",
+      "¿Sin lactosa? Usa yogur griego deslactosado."
+    ],
+    "alergenos": [
+      "Lácteos",
+      "Frutos secos"
+    ],
+    "aliadoKey": "yogur_griego",
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "MER-M3",
+    "nombre": "Choclo cocido desgranado con queso fresco serrano",
+    "categoria": "Meriendas",
+    "objetivo": "Mantenimiento",
+    "kcal": 315,
+    "proteina": 16,
+    "carbos": 37,
+    "grasas": 11.5,
+    "fibra": 4.5,
+    "tiempo": 8,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Rápido (<10 min)",
+      "Peruano clásico",
+      "Sin proteína en polvo",
+      "Apto para táper",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Choclo desgranado cocido",
+        "qty": 160,
+        "unit": "g",
+        "estado": "cocido",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Queso fresco serrano",
+        "qty": 60,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Sal y limón (opcional)",
+        "qty": 5,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      }
+    ],
+    "pasos": [
+      "Calienta ligeramente el choclo cocido (o cómelo frío).",
+      "Corta el queso fresco en cubos medianos.",
+      "Mezcla ambos en bowl o táper con pizca de sal."
+    ],
+    "reemplazos": [
+      "¿Más proteína? Suma 1 huevo sancochado.",
+      "Clásico peruano muy saciante para media tarde."
+    ],
+    "alergenos": [
+      "Lácteos"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "MER-M4",
+    "nombre": "Atún express con galletas de arroz y palta en láminas",
+    "categoria": "Meriendas",
+    "objetivo": "Mantenimiento",
+    "kcal": 290,
+    "proteina": 26,
+    "carbos": 20,
+    "grasas": 12,
+    "fibra": 3.5,
+    "tiempo": 5,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Rápido (<10 min)",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Apto para táper",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Atún en agua escurrido",
+        "qty": 100,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Galletas de arroz integral",
+        "qty": 3,
+        "unit": "und",
+        "estado": "listo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Palta fuerte",
+        "qty": 60,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Limón y pimienta",
+        "qty": 10,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      }
+    ],
+    "pasos": [
+      "Escurre bien el atún y sazona con limón y pimienta.",
+      "Coloca láminas de palta sobre las galletas de arroz.",
+      "Corona con el atún y disfruta al toque."
+    ],
+    "reemplazos": [
+      "¿Sin galletas de arroz? Usa 2 tostadas integrales.",
+      "¿Sin atún? Usa 90 g de pollo deshilachado."
+    ],
+    "alergenos": [
+      "Pescado"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "MER-M5",
+    "nombre": "Tarwi (chocho) sazonado con limón, tomate y culantro",
+    "categoria": "Meriendas",
+    "objetivo": "Mantenimiento",
+    "kcal": 275,
+    "proteina": 22,
+    "carbos": 18,
+    "grasas": 12.5,
+    "fibra": 8.5,
+    "tiempo": 5,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Rápido (<10 min)",
+      "Peruano clásico",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Apto para táper",
+      "Alto en fibra",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Tarwi / chocho cocido y lavado",
+        "qty": 150,
+        "unit": "g",
+        "estado": "cocido",
+        "grupo": "Proteínas"
+      },
+      {
+        "item": "Tomate y cebolla roja",
+        "qty": 80,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Limón y culantro",
+        "qty": 20,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Aceite de oliva",
+        "qty": 4,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Enjuaga ligeramente el tarwi cocido y escurre.",
+      "Mezcla con tomate y cebolla en cubitos, culantro y limón.",
+      "Añade sal, pimienta y el chorrito de aceite."
+    ],
+    "reemplazos": [
+      "Ceviche de chocho peruano: altísimo en proteína vegetal y fibra.",
+      "Combina con 50 g de cancha o choclo para más energía."
+    ],
+    "alergenos": [
+      "Ninguno"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "MER-M6",
+    "nombre": "Manzana verde en gajos con mantequilla de maní",
+    "categoria": "Meriendas",
+    "objetivo": "Mantenimiento",
+    "kcal": 280,
+    "proteina": 9,
+    "carbos": 28,
+    "grasas": 15.5,
+    "fibra": 6.5,
+    "tiempo": 4,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Rápido (<10 min)",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Apto para táper",
+      "Alto en fibra",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Manzana verde o delicia",
+        "qty": 160,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Mantequilla de maní natural",
+        "qty": 30,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Canela en polvo",
+        "qty": 1,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Corta la manzana en gajos y espolvorea canela.",
+      "Sirve la mantequilla de maní en un potecito para untar.",
+      "Ideal para llevar sin refrigeración."
+    ],
+    "reemplazos": [
+      "¿Alergia al maní? Usa mantequilla de almendras o semillas.",
+      "¿Más proteína? Acompaña con 100 g de yogur griego 0%."
+    ],
+    "alergenos": [
+      "Maní"
+    ],
+    "aliadoKey": "mantequilla_mani",
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "MER-V1",
+    "nombre": "Sándwich de mantequilla de maní, plátano y miel en pan integral",
+    "categoria": "Meriendas",
+    "objetivo": "Volumen",
+    "kcal": 505,
+    "proteina": 16,
+    "carbos": 68,
+    "grasas": 19.5,
+    "fibra": 9,
+    "tiempo": 5,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Rápido (<10 min)",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Apto para táper",
+      "Alto en fibra",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Pan integral (rebanadas)",
+        "qty": 2,
+        "unit": "und",
+        "estado": "listo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Mantequilla de maní natural",
+        "qty": 35,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Plátano de seda",
+        "qty": 110,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Miel de abeja",
+        "qty": 18,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Unta la mantequilla de maní sobre las dos rebanadas.",
+      "Coloca el plátano en rodajas y rocía la miel.",
+      "Cierra y lleva envuelto para pre o post-entreno."
+    ],
+    "reemplazos": [
+      "¿Más proteína? Toma un vaso de leche o 1/2 scoop de whey aparte.",
+      "¿Sin gluten? Usa 2 tortitas gruesas de arroz."
+    ],
+    "alergenos": [
+      "Gluten",
+      "Maní"
+    ],
+    "aliadoKey": "mantequilla_mani",
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "MER-V2",
+    "nombre": "Mix energético de maní, almendras, pasas y cacao",
+    "categoria": "Meriendas",
+    "objetivo": "Volumen",
+    "kcal": 495,
+    "proteina": 15,
+    "carbos": 36,
+    "grasas": 33,
+    "fibra": 6.5,
+    "tiempo": 2,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Rápido (<10 min)",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Apto para táper",
+      "Alto en fibra",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Maní tostado sin sal",
+        "qty": 35,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Almendras",
+        "qty": 25,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Pasas rubias o negras",
+        "qty": 35,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Chispas o trozos de cacao 70%",
+        "qty": 15,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Combina todos los ingredientes en un frasco o bolsa reutilizable.",
+      "Mezcla bien para distribuir el cacao y las pasas.",
+      "Cero cocción; perfecto para el bolsillo o mochila."
+    ],
+    "reemplazos": [
+      "¿Sin almendras? Reemplaza por pecanas o castañas.",
+      "No comas directo del paquete grande: pesa tu porción."
+    ],
+    "alergenos": [
+      "Maní",
+      "Frutos secos"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "MER-V3",
+    "nombre": "Yogur griego entero con granola casera, nueces y mango",
+    "categoria": "Meriendas",
+    "objetivo": "Volumen",
+    "kcal": 505,
+    "proteina": 21,
+    "carbos": 56,
+    "grasas": 22,
+    "fibra": 6,
+    "tiempo": 5,
+    "costo": "S//",
+    "tags": [
+      "Rápido (<10 min)",
+      "Sin proteína en polvo",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Yogur griego entero natural",
+        "qty": 200,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Granola baja en azúcar",
+        "qty": 45,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Mango en cubos",
+        "qty": 120,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Nueces picadas",
+        "qty": 15,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Sirve el yogur entero en bowl.",
+      "Añade los cubos de mango fresco.",
+      "Agrega granola y nueces justo antes de comer para mantener crocantez."
+    ],
+    "reemplazos": [
+      "¿Sin granola? Usa avena tostada con canela y miel.",
+      "¿Más proteína? Mezcla 1/2 scoop de whey vainilla."
+    ],
+    "alergenos": [
+      "Lácteos",
+      "Gluten",
+      "Frutos secos"
+    ],
+    "aliadoKey": "yogur_griego",
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "MER-V4",
+    "nombre": "Bolitas energéticas de avena, dátil, whey y maní",
+    "categoria": "Meriendas",
+    "objetivo": "Volumen",
+    "kcal": 470,
+    "proteina": 27,
+    "carbos": 52,
+    "grasas": 17,
+    "fibra": 7,
+    "tiempo": 12,
+    "costo": "S//",
+    "tags": [
+      "Apto para táper",
+      "Alto en fibra",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Avena en hojuelas",
+        "qty": 50,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Dátiles sin pepa",
+        "qty": 40,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Whey proteína vainilla/chocolate",
+        "qty": 25,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Suplementos"
+      },
+      {
+        "item": "Mantequilla de maní",
+        "qty": 25,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Agua tibia",
+        "qty": 15,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Procesa los dátiles remojados con la avena, proteína y mantequilla de maní.",
+      "Añade agua de a poquitos hasta lograr una masa moldeable.",
+      "Forma 4 bolitas compactas y refrigera 20 min."
+    ],
+    "reemplazos": [
+      "¿Sin dátiles? Usa pasas o 20 g de miel.",
+      "Se conservan bien en táper refrigerado hasta 5 días."
+    ],
+    "alergenos": [
+      "Lácteos",
+      "Gluten",
+      "Maní"
+    ],
+    "aliadoKey": "mantequilla_mani",
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "MER-V5",
+    "nombre": "Hummus cremoso de garbanzo con pan pita y pollo deshilachado",
+    "categoria": "Meriendas",
+    "objetivo": "Volumen",
+    "kcal": 495,
+    "proteina": 34,
+    "carbos": 52,
+    "grasas": 16.5,
+    "fibra": 9,
+    "tiempo": 10,
+    "costo": "S//",
+    "tags": [
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Apto para táper",
+      "Alto en fibra",
+      "Salado"
+    ],
+    "ingredientes": [
+      {
+        "item": "Garbanzos cocidos",
+        "qty": 120,
+        "unit": "g",
+        "estado": "cocido",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Aceite de oliva",
+        "qty": 10,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Limón, ajo y comino",
+        "qty": 15,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Pan pita integral",
+        "qty": 1,
+        "unit": "und",
+        "estado": "listo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Pechuga de pollo cocida",
+        "qty": 80,
+        "unit": "g",
+        "estado": "cocido",
+        "grupo": "Proteínas"
+      }
+    ],
+    "pasos": [
+      "Licúa garbanzos, aceite de oliva, limón, ajo, comino y chorrito de agua hasta hacer puré.",
+      "Extiende el hummus en un bowl y coloca el pollo deshilachado encima.",
+      "Sirve con pan pita tibio cortado en triángulos."
+    ],
+    "reemplazos": [
+      "Añade 1 cdta de tahini (pasta de ajonjolí) si tienes en casa.",
+      "¿Sin pan pita? Usa 2 rebanadas de pan integral tostado."
+    ],
+    "alergenos": [
+      "Gluten"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "MER-V6",
+    "nombre": "Queso fresco entero con dulce de guayaba y pecanas",
+    "categoria": "Meriendas",
+    "objetivo": "Volumen",
+    "kcal": 440,
+    "proteina": 19,
+    "carbos": 36,
+    "grasas": 25,
+    "fibra": 3.5,
+    "tiempo": 3,
+    "costo": "S//",
+    "tags": [
+      "Rápido (<10 min)",
+      "Sin proteína en polvo",
+      "Apto para táper",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Queso fresco entero",
+        "qty": 100,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Dulce de guayaba o membrillo",
+        "qty": 40,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Pecanas",
+        "qty": 20,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Corta el queso fresco y el dulce en láminas del mismo tamaño.",
+      "Intercala ambos en un plato o táper.",
+      "Acompaña con pecanas enteras o picadas."
+    ],
+    "reemplazos": [
+      "¿Sin dulce de guayaba? Cambia por 30 g de miel o mermelada.",
+      "Combinación clásica tipo Romeo y Julieta con alta densidad calórica."
+    ],
+    "alergenos": [
+      "Lácteos",
+      "Frutos secos"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "POS-D1",
+    "nombre": "Gelatina proteica de fresa batida con yogur griego 0%",
+    "categoria": "Postres",
+    "objetivo": "Definición",
+    "kcal": 155,
+    "proteina": 22,
+    "carbos": 13,
+    "grasas": 1.5,
+    "fibra": 1.5,
+    "tiempo": 10,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Rápido (<10 min)",
+      "Sin proteína en polvo",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Gelatina light de fresa (sobre en polvo)",
+        "qty": 15,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Agua caliente y fría",
+        "qty": 200,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Yogur griego 0%",
+        "qty": 180,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Fresas picadas",
+        "qty": 60,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      }
+    ],
+    "pasos": [
+      "Disuelve la gelatina light en 100 ml de agua caliente y agrega 100 ml fría.",
+      "Cuando esté tibia, licúala o bátela con el yogur griego 0% hasta espumar.",
+      "Refrigera 2 horas y decora con fresas."
+    ],
+    "reemplazos": [
+      "¿Más proteína? Añade 1/2 scoop de whey de fresa o vainilla.",
+      "Sacia muchísimo el antojo dulce nocturno por muy pocas calorías."
+    ],
+    "alergenos": [
+      "Lácteos"
+    ],
+    "aliadoKey": "yogur_griego",
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "POS-D2",
+    "nombre": "Mousse ligero de cacao amargo con yogur descremado",
+    "categoria": "Postres",
+    "objetivo": "Definición",
+    "kcal": 160,
+    "proteina": 21,
+    "carbos": 12,
+    "grasas": 3.2,
+    "fibra": 3,
+    "tiempo": 5,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Rápido (<10 min)",
+      "Sin proteína en polvo",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Yogur griego 0%",
+        "qty": 200,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Cacao puro amargo en polvo",
+        "qty": 12,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Stevia o fruta del monje",
+        "qty": 2,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Esencia de vainilla",
+        "qty": 2,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Mezcla el cacao con 1 cda de agua tibia hasta formar pasta sin grumos.",
+      "Incorpora el yogur griego, la vainilla y stevia batiendo enérgicamente.",
+      "Enfría 20 min para textura más firme."
+    ],
+    "reemplazos": [
+      "¿Sin yogur 0%? Usa yogur natural descremado + 1/2 scoop de whey.",
+      "Agrega una pizca de sal fina para realzar el cacao."
+    ],
+    "alergenos": [
+      "Lácteos"
+    ],
+    "aliadoKey": "yogur_griego",
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "POS-D3",
+    "nombre": "Manzanas al horno con canela y crema de vainilla proteica",
+    "categoria": "Postres",
+    "objetivo": "Definición",
+    "kcal": 180,
+    "proteina": 17,
+    "carbos": 25,
+    "grasas": 1.5,
+    "fibra": 4.5,
+    "tiempo": 18,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Alto en fibra",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Manzana delicia o roja",
+        "qty": 150,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Yogur griego 0%",
+        "qty": 100,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Whey proteína vainilla",
+        "qty": 10,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Suplementos"
+      },
+      {
+        "item": "Canela en polvo",
+        "qty": 2,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Corta la manzana en gajos, espolvorea canela y lleva al horno o airfryer 12 min a 180°C (o 3 min al microondas).",
+      "Mezcla el yogur griego con el whey de vainilla.",
+      "Sirve los gajos tibios junto a la crema fría."
+    ],
+    "reemplazos": [
+      "¿Sin whey? Usa 150 g de yogur griego con esencia de vainilla y stevia.",
+      "Postre tibio ideal para noches de ansiedad."
+    ],
+    "alergenos": [
+      "Lácteos"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "POS-D4",
+    "nombre": "Helado relámpago de arándanos y claras pasteurizadas",
+    "categoria": "Postres",
+    "objetivo": "Definición",
+    "kcal": 150,
+    "proteina": 19,
+    "carbos": 17,
+    "grasas": 1,
+    "fibra": 3.5,
+    "tiempo": 6,
+    "costo": "S//",
+    "tags": [
+      "Rápido (<10 min)",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Arándanos congelados",
+        "qty": 120,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Claras pasteurizadas",
+        "qty": 150,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Stevia y limón",
+        "qty": 3,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Bate las claras pasteurizadas con stevia y gotas de limón hasta montar un poco.",
+      "Agrega los arándanos congelados y procesa/licúa hasta punto de helado suave.",
+      "Consume al momento (si se congela horas se endurece demasiado)."
+    ],
+    "reemplazos": [
+      "IMPORTANTE: usa solo claras pasteurizadas de envase sellado (no huevo crudo sin pasteurizar).",
+      "¿Sin arándanos? Usa fresas congeladas."
+    ],
+    "alergenos": [
+      "Huevo"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "POS-D5",
+    "nombre": "Flan exprés de claras y huevo con stevia",
+    "categoria": "Postres",
+    "objetivo": "Definición",
+    "kcal": 140,
+    "proteina": 19,
+    "carbos": 7,
+    "grasas": 4.5,
+    "fibra": 0,
+    "tiempo": 8,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Rápido (<10 min)",
+      "Sin proteína en polvo",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Claras de huevo",
+        "qty": 120,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Huevo entero",
+        "qty": 1,
+        "unit": "und",
+        "estado": "crudo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Leche descremada sin lactosa",
+        "qty": 100,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Vainilla y stevia",
+        "qty": 3,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Bate las claras, huevo, leche, vainilla y stevia sin generar mucha espuma.",
+      "Vierte en una taza apta para microondas.",
+      "Cocina en tandas de 1 min (total ~2.5–3 min) hasta cuajar; enfría antes de desmoldar."
+    ],
+    "reemplazos": [
+      "¿Sin leche? Usa bebida de almendras sin azúcar.",
+      "Rocía canela al desmoldar."
+    ],
+    "alergenos": [
+      "Huevo",
+      "Lácteos"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "POS-D6",
+    "nombre": "Paletas heladas de maracuyá con yogur descremado",
+    "categoria": "Postres",
+    "objetivo": "Definición",
+    "kcal": 130,
+    "proteina": 14,
+    "carbos": 15,
+    "grasas": 1.5,
+    "fibra": 1,
+    "tiempo": 5,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Rápido (<10 min)",
+      "Sin proteína en polvo",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Yogur griego 0%",
+        "qty": 140,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Pulpa concentrada de maracuyá",
+        "qty": 60,
+        "unit": "ml",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Stevia o edulcorante",
+        "qty": 2,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Mezcla el yogur griego con la pulpa de maracuyá colada y stevia al gusto.",
+      "Vierte en 2 moldes de paleta o vasos pequeños con palito.",
+      "Congela mínimo 4 horas antes de disfrutar."
+    ],
+    "reemplazos": [
+      "¿Sin maracuyá? Usa pulpa de mango o fresa licuada.",
+      "Refrescante para el verano en Lima."
+    ],
+    "alergenos": [
+      "Lácteos"
+    ],
+    "aliadoKey": "yogur_griego",
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "POS-M1",
+    "nombre": "Mug cake de cacao, avena y whey",
+    "categoria": "Postres",
+    "objetivo": "Mantenimiento",
+    "kcal": 295,
+    "proteina": 29,
+    "carbos": 29,
+    "grasas": 7,
+    "fibra": 5.5,
+    "tiempo": 5,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Rápido (<10 min)",
+      "Alto en fibra",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Avena molida",
+        "qty": 35,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Whey proteína chocolate/vainilla",
+        "qty": 25,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Suplementos"
+      },
+      {
+        "item": "Huevo entero",
+        "qty": 1,
+        "unit": "und",
+        "estado": "crudo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Cacao puro",
+        "qty": 8,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Leche sin lactosa",
+        "qty": 60,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Polvo de hornear",
+        "qty": 2,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Mezcla todos los ingredientes en una taza grande hasta no ver grumos.",
+      "Lleva al microondas 60–80 segundos (vigila para no secarlo).",
+      "Disfruta tibio; si deseas centro húmedo, para en 55 segundos."
+    ],
+    "reemplazos": [
+      "¿Sin whey? Usa 2 cdas de harina de avena extra y 100 g de yogur griego.",
+      "¿Más crocante? Agrega 1 cdta de almendras laminadas."
+    ],
+    "alergenos": [
+      "Huevo",
+      "Lácteos",
+      "Gluten"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "POS-M2",
+    "nombre": "Arroz con leche proteico ligero con canela",
+    "categoria": "Postres",
+    "objetivo": "Mantenimiento",
+    "kcal": 305,
+    "proteina": 24,
+    "carbos": 42,
+    "grasas": 4.5,
+    "fibra": 1.5,
+    "tiempo": 20,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Peruano clásico",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Arroz blanco cocido",
+        "qty": 120,
+        "unit": "g",
+        "estado": "cocido",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Leche descremada sin lactosa",
+        "qty": 220,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Whey proteína vainilla",
+        "qty": 20,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Suplementos"
+      },
+      {
+        "item": "Canela en rama y clavo de olor",
+        "qty": 2,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Stevia al gusto",
+        "qty": 1,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Hierve el arroz ya cocido con la leche, canela en rama y clavo 10 min hasta espesar.",
+      "Retira del fuego, deja entibiar 3 min (si está hirviendo el whey forma grumos).",
+      "Integra la proteína disuelta en chorrito de leche y espolvorea canela molida."
+    ],
+    "reemplazos": [
+      "¿Sin whey? Añade 100 g de claras batidas cocinadas suave al final.",
+      "También puedes hacerlo con quinua para sumar fibra."
+    ],
+    "alergenos": [
+      "Lácteos"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "POS-M3",
+    "nombre": "Cheesecake en vaso con yogur griego y coulis de aguaymanto",
+    "categoria": "Postres",
+    "objetivo": "Mantenimiento",
+    "kcal": 280,
+    "proteina": 21,
+    "carbos": 29,
+    "grasas": 8.5,
+    "fibra": 4,
+    "tiempo": 10,
+    "costo": "S//",
+    "tags": [
+      "Rápido (<10 min)",
+      "Peruano clásico",
+      "Sin proteína en polvo",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Yogur griego natural",
+        "qty": 160,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Queso crema light",
+        "qty": 35,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Galleta de avena triturada",
+        "qty": 25,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Aguaymanto fresco",
+        "qty": 90,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Stevia y vainilla",
+        "qty": 3,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Coloca la galleta triturada al fondo de un vaso.",
+      "Bate el yogur griego con el queso crema light, vainilla y stevia; vierte encima.",
+      "Reduce el aguaymanto en sartén 4 min con chorrito de agua y stevia; corona frío."
+    ],
+    "reemplazos": [
+      "¿Sin aguaymanto? Usa fresas o maracuyá.",
+      "Súper vistoso para preparar en vasitos de comida."
+    ],
+    "alergenos": [
+      "Lácteos",
+      "Gluten"
+    ],
+    "aliadoKey": "yogur_griego",
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "POS-M4",
+    "nombre": "Trufas de cacao, avena molida y puré de camote",
+    "categoria": "Postres",
+    "objetivo": "Mantenimiento",
+    "kcal": 285,
+    "proteina": 16,
+    "carbos": 40,
+    "grasas": 6.5,
+    "fibra": 6.5,
+    "tiempo": 12,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Sin proteína en polvo",
+      "Apto para táper",
+      "Alto en fibra",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Camote amarillo sancochado",
+        "qty": 100,
+        "unit": "g",
+        "estado": "cocido",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Avena molida",
+        "qty": 30,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Cacao puro",
+        "qty": 12,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Whey proteína chocolate",
+        "qty": 15,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Suplementos"
+      },
+      {
+        "item": "Coco rallado o chispas",
+        "qty": 6,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Aplasta el camote sancochado hasta lograr un puré suave.",
+      "Mezcla con la avena molida, cacao y proteína (o stevia + 2 cdas de leche en polvo).",
+      "Forma 4 bolitas, pásalas por coco rallado o cacao extra y refrigera 30 min."
+    ],
+    "reemplazos": [
+      "¿Sin whey? Usa leche en polvo descremada y 10 g de maní molido.",
+      "Perfectas para llevar en cajita."
+    ],
+    "alergenos": [
+      "Lácteos",
+      "Gluten"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "POS-M5",
+    "nombre": "Pudín de chía y lúcuma con leche descremada",
+    "categoria": "Postres",
+    "objetivo": "Mantenimiento",
+    "kcal": 275,
+    "proteina": 15,
+    "carbos": 36,
+    "grasas": 8,
+    "fibra": 9.5,
+    "tiempo": 5,
+    "costo": "S//",
+    "tags": [
+      "Rápido (<10 min)",
+      "Peruano clásico",
+      "Sin proteína en polvo",
+      "Apto para táper",
+      "Alto en fibra",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Leche descremada sin lactosa",
+        "qty": 220,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Semillas de chía",
+        "qty": 25,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Pulpa o harina de lúcuma",
+        "qty": 45,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Stevia o miel (1 cdta)",
+        "qty": 5,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Vainilla",
+        "qty": 2,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Licúa la leche con la lúcuma, vainilla y stevia.",
+      "Vierte en frasco, agrega la chía y mezcla muy bien dos veces en los primeros 10 min.",
+      "Refrigera mínimo 3 horas o toda la noche."
+    ],
+    "reemplazos": [
+      "¿Sin lúcuma? Cambia por 80 g de mango maduro.",
+      "Si usas harina de lúcuma, con 15–20 g basta (reduce carbos)."
+    ],
+    "alergenos": [
+      "Lácteos"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "POS-M6",
+    "nombre": "Brownie fit de frejol negro, huevo y cacao puro",
+    "categoria": "Postres",
+    "objetivo": "Mantenimiento",
+    "kcal": 275,
+    "proteina": 16,
+    "carbos": 33,
+    "grasas": 8.5,
+    "fibra": 8,
+    "tiempo": 25,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Sin lactosa",
+      "Apto para táper",
+      "Alto en fibra",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Frejol negro cocido sin sal",
+        "qty": 120,
+        "unit": "g",
+        "estado": "cocido",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Huevo entero",
+        "qty": 1,
+        "unit": "und",
+        "estado": "crudo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Cacao puro",
+        "qty": 18,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Avena molida",
+        "qty": 20,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Aceite de oliva o coco",
+        "qty": 4,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Polvo de hornear y stevia",
+        "qty": 4,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Licúa todos los ingredientes hasta obtener una crema oscura totalmente lisa.",
+      "Vierte en molde pequeño engrasado o con papel manteca.",
+      "Hornea a 180°C por 16–18 min (el centro queda húmedo tipo fudge)."
+    ],
+    "reemplazos": [
+      "¡No sabe a frejol! El cacao enmascara totalmente la legumbre.",
+      "¿Sin frejol negro? Funciona igual con garbanzo cocido."
+    ],
+    "alergenos": [
+      "Huevo",
+      "Gluten"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "POS-V1",
+    "nombre": "Helado cremoso de plátano, lúcuma, leche entera y whey",
+    "categoria": "Postres",
+    "objetivo": "Volumen",
+    "kcal": 495,
+    "proteina": 34,
+    "carbos": 59,
+    "grasas": 13,
+    "fibra": 4.5,
+    "tiempo": 6,
+    "costo": "S//",
+    "tags": [
+      "Rápido (<10 min)",
+      "Peruano clásico",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Plátano de seda congelado",
+        "qty": 140,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Pulpa de lúcuma",
+        "qty": 60,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Leche entera",
+        "qty": 150,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Whey proteína vainilla",
+        "qty": 30,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Suplementos"
+      },
+      {
+        "item": "Pecanas picadas",
+        "qty": 10,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Licúa el plátano congelado, lúcuma, leche entera y proteína a potencia alta hasta punto cremoso.",
+      "Si quieres textura más dura, congela 30 min.",
+      "Decora con pecanas picadas."
+    ],
+    "reemplazos": [
+      "¿Sin lúcuma? Reemplaza por 2 cdas de cacao puro o café espresso.",
+      "Postre perfecto post-entreno en etapa de volumen."
+    ],
+    "alergenos": [
+      "Lácteos",
+      "Frutos secos"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "POS-V2",
+    "nombre": "Tiramisú proteico en copa con queso crema, café y avena",
+    "categoria": "Postres",
+    "objetivo": "Volumen",
+    "kcal": 480,
+    "proteina": 26,
+    "carbos": 48,
+    "grasas": 20,
+    "fibra": 4.5,
+    "tiempo": 12,
+    "costo": "S//",
+    "tags": [
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Avena molida o bizcotelas integrales",
+        "qty": 50,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Café espresso frío",
+        "qty": 60,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Queso crema normal",
+        "qty": 45,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Yogur griego natural",
+        "qty": 100,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Whey proteína vainilla",
+        "qty": 15,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Suplementos"
+      },
+      {
+        "item": "Cacao puro para espolvorear",
+        "qty": 6,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Miel o azúcar de coco",
+        "qty": 12,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Mezcla la base de avena/bizcotela humedecida con café espresso y coloca al fondo de una copa.",
+      "Bate el queso crema a temperatura ambiente con yogur griego, whey y miel.",
+      "Forma capas y termina espolvoreando cacao puro; refrigera 1 hora."
+    ],
+    "reemplazos": [
+      "¿Sensible a la cafeína de noche? Usa café descafeinado.",
+      "¿Más proteína? Usa 25 g de whey."
+    ],
+    "alergenos": [
+      "Lácteos",
+      "Gluten"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "POS-V3",
+    "nombre": "Galletas blandas de avena, mantequilla de maní y cacao 70%",
+    "categoria": "Postres",
+    "objetivo": "Volumen",
+    "kcal": 495,
+    "proteina": 18,
+    "carbos": 52,
+    "grasas": 24,
+    "fibra": 7.5,
+    "tiempo": 18,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Sin lactosa",
+      "Sin proteína en polvo",
+      "Apto para táper",
+      "Alto en fibra",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Avena en hojuelas",
+        "qty": 55,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Plátano maduro",
+        "qty": 90,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Mantequilla de maní natural",
+        "qty": 30,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Huevo entero",
+        "qty": 1,
+        "unit": "und",
+        "estado": "crudo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Chispas o trozos de chocolate 70%",
+        "qty": 18,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Tritura el plátano con tenedor; añade huevo y mantequilla de maní.",
+      "Incorpora la avena y el chocolate picado; forma 4 galletas sobre bandeja.",
+      "Hornea a 180°C por 12 min (o airfryer 10 min) hasta dorar bordes."
+    ],
+    "reemplazos": [
+      "¿Alergia al maní? Usa mantequilla de almendras o aceite de coco + pecanas.",
+      "Excelentes para acompañar con café o vaso de leche."
+    ],
+    "alergenos": [
+      "Huevo",
+      "Gluten",
+      "Maní"
+    ],
+    "aliadoKey": "mantequilla_mani",
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "POS-V4",
+    "nombre": "Mazamorra morada energética con kiwicha pop y yogur griego",
+    "categoria": "Postres",
+    "objetivo": "Volumen",
+    "kcal": 445,
+    "proteina": 22,
+    "carbos": 69,
+    "grasas": 8.5,
+    "fibra": 6.5,
+    "tiempo": 20,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Peruano clásico",
+      "Alto en fibra",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Maíz morado hervido (chicha) + chuño/maicena",
+        "qty": 25,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Manzana, piña y membrillo en cubos",
+        "qty": 120,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Kiwicha pop",
+        "qty": 25,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Yogur griego entero",
+        "qty": 150,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Miel o panela",
+        "qty": 15,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Canela y clavo",
+        "qty": 2,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Hierve agua con maíz morado, canela, clavo y cáscara de piña; cuela y cocina la fruta picada.",
+      "Espesa con chuño o maicena disuelta en agua fría y endulza suave con miel/panela.",
+      "Sirve tibia o fría coronada con yogur griego y kiwicha pop."
+    ],
+    "reemplazos": [
+      "¿Sin yogur entero? Usa yogur griego natural + 1/2 scoop de whey.",
+      "Aporta antioxidantes (antocianinas) y carbos fáciles de digerir."
+    ],
+    "alergenos": [
+      "Lácteos"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "POS-V5",
+    "nombre": "Tres leches fit en vaso con proteína de vainilla y pecanas",
+    "categoria": "Postres",
+    "objetivo": "Volumen",
+    "kcal": 505,
+    "proteina": 32,
+    "carbos": 54,
+    "grasas": 17.5,
+    "fibra": 3.5,
+    "tiempo": 10,
+    "costo": "S//",
+    "tags": [
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Bizcocho casero o pan brioche integral",
+        "qty": 60,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Leche evaporada",
+        "qty": 60,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Leche entera",
+        "qty": 80,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Yogur griego natural",
+        "qty": 80,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Whey proteína vainilla",
+        "qty": 20,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Suplementos"
+      },
+      {
+        "item": "Pecanas picadas y canela",
+        "qty": 15,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Corta el bizcocho o pan en cubos y acomoda en un vaso ancho.",
+      "Licúa las dos leches con el whey y baña la base para que absorba bien.",
+      "Cubre con yogur griego frío, canela y pecanas picadas."
+    ],
+    "reemplazos": [
+      "¿Sin lactosa? Usa leche evaporada y entera sin lactosa.",
+      "Deja reposar 30 min en frío para que quede bien húmedo."
+    ],
+    "alergenos": [
+      "Lácteos",
+      "Gluten",
+      "Frutos secos"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "POS-V6",
+    "nombre": "Blondies de quinua inflada, chocolate blanco sin azúcar y pecanas",
+    "categoria": "Postres",
+    "objetivo": "Volumen",
+    "kcal": 490,
+    "proteina": 21,
+    "carbos": 51,
+    "grasas": 22,
+    "fibra": 6,
+    "tiempo": 20,
+    "costo": "S//",
+    "tags": [
+      "Peruano clásico",
+      "Apto para táper",
+      "Alto en fibra",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Quinua inflada (pop)",
+        "qty": 30,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Harina de avena",
+        "qty": 35,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Huevo entero",
+        "qty": 1,
+        "unit": "und",
+        "estado": "crudo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Whey proteína vainilla",
+        "qty": 15,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Suplementos"
+      },
+      {
+        "item": "Chocolate blanco sin azúcar",
+        "qty": 20,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Pecanas picadas",
+        "qty": 20,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Leche entera",
+        "qty": 50,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      }
+    ],
+    "pasos": [
+      "Mezcla harina de avena, quinua pop, whey, huevo y leche hasta tener masa espesa.",
+      "Agrega la mitad del chocolate blanco troceado y pecanas.",
+      "Hornea en molde pequeño 14 min a 180°C; decora con el chocolate restante."
+    ],
+    "reemplazos": [
+      "¿Sin quinua pop? Usa kiwicha inflada o avena entera.",
+      "Quedan crocantes por fuera y suaves por dentro."
+    ],
+    "alergenos": [
+      "Huevo",
+      "Lácteos",
+      "Gluten",
+      "Frutos secos"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "BAT-D1",
+    "nombre": "Batido verde proteico (espinaca, pepino, piña, kion y isolate)",
+    "categoria": "Batidos",
+    "objetivo": "Definición",
+    "kcal": 195,
+    "proteina": 27,
+    "carbos": 19,
+    "grasas": 1.2,
+    "fibra": 3.5,
+    "tiempo": 4,
+    "costo": "S//",
+    "tags": [
+      "Rápido (<10 min)",
+      "Sin lactosa",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Whey isolate vainilla o neutra",
+        "qty": 30,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Suplementos"
+      },
+      {
+        "item": "Espinaca fresca",
+        "qty": 50,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Pepino pelado",
+        "qty": 80,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Piña fresca",
+        "qty": 100,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Kion fresco",
+        "qty": 5,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Agua fría y hielo",
+        "qty": 250,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Licúa primero la espinaca, pepino, piña, kion y agua hasta disolver toda la fibra.",
+      "Agrega el hielo y el scoop de aislado.",
+      "Pulsa 10 segundos para mezclar sin espumar demasiado y sirve."
+    ],
+    "reemplazos": [
+      "¿Sin isolate? Usa proteína vegetal neutra o albúmina.",
+      "Muy refrescante y ligero para media mañana."
+    ],
+    "alergenos": [
+      "Lácteos"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "BAT-D2",
+    "nombre": "Frappé de café helado con vainilla proteica y leche de almendras",
+    "categoria": "Batidos",
+    "objetivo": "Definición",
+    "kcal": 165,
+    "proteina": 26,
+    "carbos": 5,
+    "grasas": 4.2,
+    "fibra": 1.5,
+    "tiempo": 3,
+    "costo": "S//",
+    "tags": [
+      "Rápido (<10 min)",
+      "Sin lactosa",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Whey isolate vainilla",
+        "qty": 30,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Suplementos"
+      },
+      {
+        "item": "Café espresso o pasado frío",
+        "qty": 80,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Leche de almendras sin azúcar",
+        "qty": 220,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Hielo en cubos",
+        "qty": 120,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Canela y stevia",
+        "qty": 2,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Coloca el café frío, leche de almendras, proteína y stevia en la licuadora.",
+      "Añade abundante hielo y licúa hasta textura de frappé.",
+      "Espolvorea canela encima."
+    ],
+    "reemplazos": [
+      "¿Entrenas de noche? Usa café descafeinado.",
+      "¿Más económico? Usa agua fría + 1 cda de leche descremada."
+    ],
+    "alergenos": [
+      "Lácteos",
+      "Frutos secos"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "BAT-D3",
+    "nombre": "Smoothie de fresa y chía con aislado sin azúcar",
+    "categoria": "Batidos",
+    "objetivo": "Definición",
+    "kcal": 215,
+    "proteina": 27,
+    "carbos": 16,
+    "grasas": 4.5,
+    "fibra": 6.5,
+    "tiempo": 4,
+    "costo": "S//",
+    "tags": [
+      "Rápido (<10 min)",
+      "Sin lactosa",
+      "Alto en fibra",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Whey isolate vainilla/fresa",
+        "qty": 30,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Suplementos"
+      },
+      {
+        "item": "Fresas congeladas",
+        "qty": 140,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Semillas de chía",
+        "qty": 10,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Agua fría o bebida almendras",
+        "qty": 250,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Licúa las fresas congeladas con el agua y el aislado hasta lograr consistencia espesa.",
+      "Incorpora las semillas de chía y da 2 pulsos cortos.",
+      "Sirve frío al instante."
+    ],
+    "reemplazos": [
+      "¿Sin chía? Reemplaza por 10 g de linaza molida.",
+      "Alta saciedad con muy pocas calorías."
+    ],
+    "alergenos": [
+      "Lácteos"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "BAT-D4",
+    "nombre": "Batido de maracuyá, hielo y albúmina o aislado",
+    "categoria": "Batidos",
+    "objetivo": "Definición",
+    "kcal": 180,
+    "proteina": 26,
+    "carbos": 15,
+    "grasas": 1.2,
+    "fibra": 2,
+    "tiempo": 3,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Rápido (<10 min)",
+      "Sin lactosa",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Albúmina de huevo o isolate vainilla",
+        "qty": 30,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Suplementos"
+      },
+      {
+        "item": "Pulpa colada de maracuyá",
+        "qty": 80,
+        "unit": "ml",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Agua fría",
+        "qty": 220,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Hielo y stevia",
+        "qty": 100,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Licúa el agua, pulpa de maracuyá, hielo y stevia.",
+      "Agrega la proteína y mezcla suave 10 segundos (la albúmina espuma si se bate de más).",
+      "Consume al toque."
+    ],
+    "reemplazos": [
+      "Sabor ácido tropical ideal después de entrenar con calor.",
+      "¿Más cuerpo? Añade 40 g de mango congelado."
+    ],
+    "alergenos": [
+      "Huevo"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "BAT-D5",
+    "nombre": "Licuado de melón con hierbabuena y yogur griego 0%",
+    "categoria": "Batidos",
+    "objetivo": "Definición",
+    "kcal": 195,
+    "proteina": 22,
+    "carbos": 22,
+    "grasas": 1.8,
+    "fibra": 2.5,
+    "tiempo": 4,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Rápido (<10 min)",
+      "Sin proteína en polvo",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Melón fresco en cubos",
+        "qty": 200,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Yogur griego 0%",
+        "qty": 200,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Hojas de hierbabuena",
+        "qty": 8,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Agua fría o hielo",
+        "qty": 120,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Licúa el melón frío con la hierbabuena y el hielo.",
+      "Agrega el yogur griego 0% y licúa hasta dejar espumoso.",
+      "Sirve inmediatamente."
+    ],
+    "reemplazos": [
+      "¿Sin melón? Usa 200 g de sandía o papaya.",
+      "Excelente alternativa sin suplementos."
+    ],
+    "alergenos": [
+      "Lácteos"
+    ],
+    "aliadoKey": "yogur_griego",
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "BAT-D6",
+    "nombre": "Batido de papaya con canela, linaza y whey isolate",
+    "categoria": "Batidos",
+    "objetivo": "Definición",
+    "kcal": 220,
+    "proteina": 27,
+    "carbos": 19,
+    "grasas": 4,
+    "fibra": 5.5,
+    "tiempo": 4,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Rápido (<10 min)",
+      "Sin lactosa",
+      "Alto en fibra",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Papaya picada",
+        "qty": 160,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Whey isolate vainilla",
+        "qty": 30,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Suplementos"
+      },
+      {
+        "item": "Linaza molida",
+        "qty": 10,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Canela en polvo",
+        "qty": 2,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Agua fría",
+        "qty": 220,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Licúa papaya, linaza, canela y agua fría hasta triturar bien.",
+      "Añade el scoop de aislado y mezcla brevemente.",
+      "Ideal para digestión ligera en la mañana."
+    ],
+    "reemplazos": [
+      "¿Estreñimiento en definición? Esta combinación de papaya y linaza ayuda muchísimo.",
+      "Usa siempre linaza molida (no entera) para aprovechar su omega-3."
+    ],
+    "alergenos": [
+      "Lácteos"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "BAT-M1",
+    "nombre": "Licuado de plátano, avena fina, leche descremada y whey",
+    "categoria": "Batidos",
+    "objetivo": "Mantenimiento",
+    "kcal": 415,
+    "proteina": 36,
+    "carbos": 56,
+    "grasas": 5.2,
+    "fibra": 5.5,
+    "tiempo": 4,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Rápido (<10 min)",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Plátano de seda",
+        "qty": 110,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Avena en hojuelas",
+        "qty": 40,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Leche descremada sin lactosa",
+        "qty": 280,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Whey proteína vainilla/chocolate",
+        "qty": 28,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Suplementos"
+      },
+      {
+        "item": "Canela en polvo",
+        "qty": 1,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Licúa primero la avena seca 10 segundos hasta hacerla polvo fino.",
+      "Añade leche, plátano, canela y hielo; licúa 20 segundos.",
+      "Incorpora la proteína y mezcla breve antes de servir."
+    ],
+    "reemplazos": [
+      "¿Sin whey? Suma 180 g de yogur griego 0%.",
+      "El clásico batido pre o post-entreno que nunca falla."
+    ],
+    "alergenos": [
+      "Lácteos",
+      "Gluten"
+    ],
+    "aliadoKey": "avena",
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "BAT-M2",
+    "nombre": "Batido de arándanos, yogur natural, chía y vainilla",
+    "categoria": "Batidos",
+    "objetivo": "Mantenimiento",
+    "kcal": 335,
+    "proteina": 29,
+    "carbos": 34,
+    "grasas": 9.5,
+    "fibra": 7.5,
+    "tiempo": 4,
+    "costo": "S//",
+    "tags": [
+      "Rápido (<10 min)",
+      "Alto en fibra",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Arándanos frescos o congelados",
+        "qty": 110,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Yogur griego natural",
+        "qty": 180,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Whey vainilla",
+        "qty": 12,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Suplementos"
+      },
+      {
+        "item": "Semillas de chía",
+        "qty": 12,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Agua o leche sin lactosa",
+        "qty": 150,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      }
+    ],
+    "pasos": [
+      "Licúa todos los ingredientes con 3 cubos de hielo.",
+      "Deja reposar 2 min si deseas que espese ligeramente por la chía.",
+      "Sirve en vaso alto."
+    ],
+    "reemplazos": [
+      "¿Sin proteína en polvo? Usa 250 g totales de yogur griego.",
+      "Rico en antioxidantes y fácil de digerir."
+    ],
+    "alergenos": [
+      "Lácteos"
+    ],
+    "aliadoKey": "yogur_griego",
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "BAT-M3",
+    "nombre": "Smoothie de mango con leche evaporada light y whey",
+    "categoria": "Batidos",
+    "objetivo": "Mantenimiento",
+    "kcal": 380,
+    "proteina": 32,
+    "carbos": 46,
+    "grasas": 7.5,
+    "fibra": 3,
+    "tiempo": 4,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Rápido (<10 min)",
+      "Peruano clásico",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Mango kent maduro en cubos",
+        "qty": 180,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Leche evaporada light",
+        "qty": 120,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Agua fría o hielo",
+        "qty": 180,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Whey proteína vainilla",
+        "qty": 28,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Suplementos"
+      }
+    ],
+    "pasos": [
+      "Congela previamente los cubos de mango para textura helada.",
+      "Licúa mango, leche evaporada light, agua fría y hielo.",
+      "Agrega el whey y pulsa 10 segundos."
+    ],
+    "reemplazos": [
+      "¿Sin lactosa? Usa leche evaporada light sin lactosa.",
+      "Sabe a cremolada de mango."
+    ],
+    "alergenos": [
+      "Lácteos"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "BAT-M4",
+    "nombre": "Licuado de cacao puro, espresso, leche sin lactosa y whey",
+    "categoria": "Batidos",
+    "objetivo": "Mantenimiento",
+    "kcal": 330,
+    "proteina": 34,
+    "carbos": 28,
+    "grasas": 9,
+    "fibra": 4,
+    "tiempo": 4,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Rápido (<10 min)",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Leche semidescremada sin lactosa",
+        "qty": 280,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Café espresso frío",
+        "qty": 60,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Cacao puro en polvo",
+        "qty": 10,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Whey proteína chocolate/vainilla",
+        "qty": 30,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Suplementos"
+      },
+      {
+        "item": "Hielo y stevia",
+        "qty": 80,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Disuelve el cacao en el espresso tibio o frío.",
+      "Licúa junto con la leche, hielo y proteína.",
+      "Estilo mocaccino proteico sin azúcar añadida."
+    ],
+    "reemplazos": [
+      "Excelente pre-entreno ligero si entrenas temprano.",
+      "Si entrenas tarde, usa café descafeinado."
+    ],
+    "alergenos": [
+      "Lácteos"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "BAT-M5",
+    "nombre": "Batido de maca negra, plátano, canela y leche",
+    "categoria": "Batidos",
+    "objetivo": "Mantenimiento",
+    "kcal": 370,
+    "proteina": 30,
+    "carbos": 48,
+    "grasas": 6.5,
+    "fibra": 4.5,
+    "tiempo": 4,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Rápido (<10 min)",
+      "Peruano clásico",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Leche semidescremada sin lactosa",
+        "qty": 280,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Maca negra gelatinizada",
+        "qty": 10,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Plátano de seda",
+        "qty": 110,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Whey proteína vainilla",
+        "qty": 25,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Suplementos"
+      },
+      {
+        "item": "Canela en polvo",
+        "qty": 2,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Licúa la leche, plátano, maca gelatinizada y canela 20 segundos.",
+      "Añade hielo y el scoop de proteína.",
+      "Sirve cremoso y consume pronto."
+    ],
+    "reemplazos": [
+      "Usa siempre maca gelatinizada (es más digerible que la cruda).",
+      "¿Sin whey? Suma 100 g de yogur griego + 2 claras pasteurizadas."
+    ],
+    "alergenos": [
+      "Lácteos"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "BAT-M6",
+    "nombre": "Smoothie tropical de piña, coco ligero y yogur griego",
+    "categoria": "Batidos",
+    "objetivo": "Mantenimiento",
+    "kcal": 335,
+    "proteina": 25,
+    "carbos": 37,
+    "grasas": 9.5,
+    "fibra": 4,
+    "tiempo": 4,
+    "costo": "S//",
+    "tags": [
+      "Rápido (<10 min)",
+      "Sin proteína en polvo",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Piña fresca en cubos",
+        "qty": 180,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Yogur griego natural",
+        "qty": 200,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Coco rallado sin azúcar",
+        "qty": 12,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Agua fría o de coco",
+        "qty": 120,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Licúa la piña con el agua fría y el coco rallado 25 seg.",
+      "Agrega el yogur griego y hielo; mezcla hasta homogeneizar.",
+      "Refrescante sabor tipo piña colada."
+    ],
+    "reemplazos": [
+      "¿Más proteína? Añade 1/2 scoop de whey vainilla.",
+      "Usa leche de coco light si no tienes coco rallado."
+    ],
+    "alergenos": [
+      "Lácteos"
+    ],
+    "aliadoKey": "yogur_griego",
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "BAT-V1",
+    "nombre": "Gainer casero (plátano, avena, maní, leche entera y whey)",
+    "categoria": "Batidos",
+    "objetivo": "Volumen",
+    "kcal": 760,
+    "proteina": 44,
+    "carbos": 86,
+    "grasas": 26,
+    "fibra": 9,
+    "tiempo": 5,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Rápido (<10 min)",
+      "Alto en fibra",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Leche entera",
+        "qty": 320,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Avena en hojuelas",
+        "qty": 65,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Plátano de seda",
+        "qty": 120,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Mantequilla de maní natural",
+        "qty": 30,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Whey proteína chocolate/vainilla",
+        "qty": 30,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Suplementos"
+      }
+    ],
+    "pasos": [
+      "Muele la avena seca en la licuadora 10 seg hasta volverla harina.",
+      "Agrega leche entera, plátano, mantequilla de maní y hielo.",
+      "Incorpora la proteína y licúa 15 seg. Mucho más limpio que un mass gainer comercial."
+    ],
+    "reemplazos": [
+      "¿Te cae pesado todo junto? Tómate la mitad antes y la mitad después de entrenar.",
+      "¿Sin lactosa? Usa leche entera sin lactosa o bebida de soya."
+    ],
+    "alergenos": [
+      "Lácteos",
+      "Gluten",
+      "Maní"
+    ],
+    "aliadoKey": "mantequilla_mani",
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "BAT-V2",
+    "nombre": "Batido de lúcuma cremosa, leche entera, miel y vainilla",
+    "categoria": "Batidos",
+    "objetivo": "Volumen",
+    "kcal": 605,
+    "proteina": 38,
+    "carbos": 79,
+    "grasas": 15,
+    "fibra": 4.5,
+    "tiempo": 4,
+    "costo": "S//",
+    "tags": [
+      "Rápido (<10 min)",
+      "Peruano clásico",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Leche entera",
+        "qty": 350,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Pulpa de lúcuma",
+        "qty": 120,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Miel de abeja",
+        "qty": 25,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Whey proteína vainilla",
+        "qty": 30,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Suplementos"
+      },
+      {
+        "item": "Hielo",
+        "qty": 80,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      }
+    ],
+    "pasos": [
+      "Licúa la leche entera con la pulpa de lúcuma congelada y la miel.",
+      "Añade hielo y la proteína de vainilla.",
+      "Queda denso y cremoso tipo milkshake."
+    ],
+    "reemplazos": [
+      "¿Sin pulpa? Usa 25 g de harina de lúcuma + 1 plátano.",
+      "Ideal para sumar calorías fáciles sin llenarte demasiado."
+    ],
+    "alergenos": [
+      "Lácteos"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "BAT-V3",
+    "nombre": "Licuado de chocolate intenso con palta, cacao, avena y dátiles",
+    "categoria": "Batidos",
+    "objetivo": "Volumen",
+    "kcal": 650,
+    "proteina": 36,
+    "carbos": 75,
+    "grasas": 22,
+    "fibra": 12.5,
+    "tiempo": 5,
+    "costo": "S//",
+    "tags": [
+      "Rápido (<10 min)",
+      "Alto en fibra",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Leche sin lactosa",
+        "qty": 280,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Palta fuerte",
+        "qty": 80,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Avena en hojuelas",
+        "qty": 45,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Dátiles sin pepa",
+        "qty": 40,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Cacao puro",
+        "qty": 12,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Whey proteína chocolate",
+        "qty": 28,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Suplementos"
+      }
+    ],
+    "pasos": [
+      "Remoja los dátiles 5 min en un poco de agua tibia.",
+      "Licúa avena, dátiles, palta, cacao y leche hasta lograr textura súper cremosa.",
+      "Suma la proteína y hielo."
+    ],
+    "reemplazos": [
+      "La palta no aporta sabor fuerte; solo textura aterciopelada y grasas saludables.",
+      "¿Sin dátiles? Reemplaza por 1 plátano maduro."
+    ],
+    "alergenos": [
+      "Lácteos",
+      "Gluten"
+    ],
+    "aliadoKey": "avena",
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "BAT-V4",
+    "nombre": "Batido de algarrobina, plátano, leche evaporada, pecanas y whey",
+    "categoria": "Batidos",
+    "objetivo": "Volumen",
+    "kcal": 695,
+    "proteina": 42,
+    "carbos": 79,
+    "grasas": 23,
+    "fibra": 5.5,
+    "tiempo": 4,
+    "costo": "S//",
+    "tags": [
+      "Rápido (<10 min)",
+      "Peruano clásico",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Leche evaporada entera",
+        "qty": 150,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Agua fría",
+        "qty": 180,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Plátano de seda",
+        "qty": 110,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Algarrobina pura",
+        "qty": 25,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Pecanas",
+        "qty": 20,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Whey proteína vainilla",
+        "qty": 30,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Suplementos"
+      }
+    ],
+    "pasos": [
+      "Licúa agua, leche evaporada, plátano, algarrobina y pecanas hasta triturar fino.",
+      "Agrega hielo y la proteína; pulsa 10 segundos.",
+      "Sabor clásico norteño convertido en batido hipercalórico."
+    ],
+    "reemplazos": [
+      "¿Sin algarrobina? Usa miel de abeja o dátil.",
+      "Puedes espolvorear canela encima."
+    ],
+    "alergenos": [
+      "Lácteos",
+      "Frutos secos"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "BAT-V5",
+    "nombre": "Smoothie de fresa con mantequilla de almendras, yogur y granola",
+    "categoria": "Batidos",
+    "objetivo": "Volumen",
+    "kcal": 600,
+    "proteina": 35,
+    "carbos": 62,
+    "grasas": 23.5,
+    "fibra": 8.5,
+    "tiempo": 5,
+    "costo": "S///",
+    "tags": [
+      "Rápido (<10 min)",
+      "Alto en fibra",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Fresas congeladas",
+        "qty": 150,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Yogur griego entero",
+        "qty": 200,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Leche entera",
+        "qty": 180,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Mantequilla de almendras",
+        "qty": 25,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Whey proteína vainilla/fresa",
+        "qty": 20,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Suplementos"
+      },
+      {
+        "item": "Granola (topping)",
+        "qty": 30,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Carbohidratos y granos"
+      }
+    ],
+    "pasos": [
+      "Licúa fresas, yogur, leche, mantequilla de almendras y proteína hasta cremoso.",
+      "Sirve en vaso o bowl ancho.",
+      "Corona con la granola crocante."
+    ],
+    "reemplazos": [
+      "¿Más económico? Usa mantequilla de maní en lugar de almendras.",
+      "Ideal como desayuno rápido líquido."
+    ],
+    "alergenos": [
+      "Lácteos",
+      "Frutos secos",
+      "Gluten"
+    ],
+    "aliadoKey": "yogur_griego",
+    "credito": "Base Nutrimundi · v2026"
+  },
+  {
+    "id": "BAT-V6",
+    "nombre": "Licuado de kiwicha precocida, mango, leche entera y maní",
+    "categoria": "Batidos",
+    "objetivo": "Volumen",
+    "kcal": 650,
+    "proteina": 35,
+    "carbos": 76,
+    "grasas": 23,
+    "fibra": 6.5,
+    "tiempo": 5,
+    "costo": "S/",
+    "tags": [
+      "Económico",
+      "Rápido (<10 min)",
+      "Peruano clásico",
+      "Alto en fibra",
+      "Dulce"
+    ],
+    "ingredientes": [
+      {
+        "item": "Kiwicha precocida o pop",
+        "qty": 45,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Carbohidratos y granos"
+      },
+      {
+        "item": "Mango maduro en cubos",
+        "qty": 150,
+        "unit": "g",
+        "estado": "crudo",
+        "grupo": "Verduras y frutas"
+      },
+      {
+        "item": "Leche entera",
+        "qty": 300,
+        "unit": "ml",
+        "estado": "listo",
+        "grupo": "Lácteos y huevos"
+      },
+      {
+        "item": "Maní tostado sin sal",
+        "qty": 25,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Grasas y despensa"
+      },
+      {
+        "item": "Whey proteína vainilla",
+        "qty": 20,
+        "unit": "g",
+        "estado": "listo",
+        "grupo": "Suplementos"
+      }
+    ],
+    "pasos": [
+      "Licúa la leche, kiwicha y maní durante 25 seg para moler bien el grano.",
+      "Añade el mango y el hielo; licúa hasta cremoso.",
+      "Integra la proteína al final."
+    ],
+    "reemplazos": [
+      "¿Sin whey? Suma 150 g de yogur griego y usa menos hielo.",
+      "¡Altamente energético y con ingredientes 100% peruanos!"
+    ],
+    "alergenos": [
+      "Lácteos",
+      "Maní"
+    ],
+    "aliadoKey": null,
+    "credito": "Base Nutrimundi · v2026"
+  }
+]

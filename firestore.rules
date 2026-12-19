@@ -1,0 +1,33 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Colección principal del foro didáctico de Nutrimundi
+    match /nutrimundi_foro_hilos/{hiloId} {
+      // Cualquiera puede leer hilos públicos
+      allow read: if true;
+
+      // Crear hilo: obliga a campos válidos, longitud controlada y verified=false desde el cliente
+      allow create: if request.resource.data.keys().hasAll(['author','role','type','title','body','createdAt','reactions','replies','pinned','verified','reports'])
+                    && request.resource.data.author is string
+                    && request.resource.data.author.size() >= 2
+                    && request.resource.data.author.size() <= 40
+                    && request.resource.data.title is string
+                    && request.resource.data.title.size() >= 4
+                    && request.resource.data.title.size() <= 110
+                    && request.resource.data.body is string
+                    && request.resource.data.body.size() >= 8
+                    && request.resource.data.body.size() <= 1500
+                    && request.resource.data.verified == false
+                    && request.resource.data.pinned == false;
+
+      // Actualizar reacciones, respuestas o reportes (NO permite auto-verificarse ni fijarse sin Auth admin)
+      allow update: if request.resource.data.verified == resource.data.verified
+                    && request.resource.data.pinned == resource.data.pinned
+                    && request.resource.data.author == resource.data.author
+                    && request.resource.data.body == resource.data.body;
+
+      // Solo administrador autenticado (configura tu correo/UID en Firebase Auth antes de publicar)
+      allow delete: if request.auth != null && request.auth.token.admin == true;
+    }
+  }
+}
