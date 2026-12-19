@@ -1356,3 +1356,7 @@ pre.code-box {
   .tab-panel { display: none !important; }
   #tab-dia { display: block !important; }
 }
+.wa-float {
+  right: auto;
+  left: 18px;
+}
