@@ -1358,14 +1358,14 @@
       }
     });
     $("btn-mod-login").addEventListener("click", () => {
-      if ($("mod-pin-input").value.trim() === MOD_PIN) {
+      if ($("mod-pin-input").value.trim() === "1504") {
         isMod = true;
         $("mod-pin-input").value = "";
         closeModal("mod-modal");
         showToast("Modo moderador activo");
         renderForum();
       } else {
-        showToast("PIN incorrecto (demo: 1234)");
+        showToast("PIN incorrecto ()");
       }
     });
     $("btn-fb-info").addEventListener("click", () => openModal("fb-modal"));
